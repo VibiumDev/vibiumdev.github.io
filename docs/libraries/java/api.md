@@ -498,7 +498,7 @@ Set extra HTTP headers
 
 `public void setHeaders(Map<String, String> headers);`
 
-Set extra HTTP headers for this page.
+Set extra HTTP headers for all requests in this page. An empty map clears them.
 
 **`page.onRequest(fn)`**
 

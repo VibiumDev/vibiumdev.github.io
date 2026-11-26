@@ -540,7 +540,7 @@ Set extra HTTP headers
 
 `setHeaders(headers: Record<string, string>): Promise<void>;`
 
-Set extra HTTP headers for all requests in this page.
+Set extra HTTP headers for all requests in this page. An empty object clears them.
 
 **`page.onRequest(fn)`**
 

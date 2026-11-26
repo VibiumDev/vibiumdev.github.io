@@ -561,7 +561,7 @@ Set extra HTTP headers
 
 `set_headers(headers: Dict[str, str]) -> None`
 
-Set extra HTTP headers for all requests in this page.
+Set extra HTTP headers for all requests in this page. An empty dict clears them.
 
 **`page.on_request(fn)`**
 
