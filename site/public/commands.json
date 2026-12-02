@@ -1311,6 +1311,22 @@
    "docs": "https://vibium.com/docs/commands/pdf/"
   },
   {
+   "command": "vibium permission",
+   "description": "Grant, deny or reset a browser permission for an origin",
+   "usage": [
+    "vibium permission [name] [granted|denied|prompt] [flags]"
+   ],
+   "flags": [
+    {
+     "flag": "--origin",
+     "description": "Origin the permission applies to (default: the current page's origin)",
+     "argument": "string"
+    }
+   ],
+   "nightlyOnly": true,
+   "docs": "https://vibium.com/docs/commands/permission/"
+  },
+  {
    "command": "vibium pipe",
    "description": "Start vibium in pipe mode where protocol messages are exchanged",
    "usage": [

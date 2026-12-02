@@ -58,6 +58,7 @@ hand the whole task to a model with [`run`](run.md) and verify it with
 | [`vibium pages`](pages.md) | List all open browser pages |
 | [`vibium paths`](paths.md) | Print browser and cache paths for the selected engine |
 | [`vibium pdf`](pdf.md) | Save page as PDF |
+| [`vibium permission`](permission.md) | Grant, deny or reset a browser permission for an origin **(nightly)** |
 | [`vibium pipe`](pipe.md) | Start vibium in pipe mode where protocol messages are exchanged |
 | [`vibium press`](press.md) | Press a key on a specific element or the focused element |
 | [`vibium ready`](ready.md) | Check the selected local browser executable files, then test AI when configured. No browser or driver is launched. |

@@ -1,5 +1,5 @@
 {
-  "source": "https://github.com/VibiumDev/vibium/blob/nightly-2026.11.30-dev.20261130203036-e90844f/docs/reference/api.md",
+  "source": "https://github.com/VibiumDev/vibium/blob/nightly-2026.12.1-dev.20261201205749-ea772c7/docs/reference/api.md",
   "stableVersion": "26.11.16",
   "surfaces": [
     "cli",
@@ -967,6 +967,37 @@
         ],
         "java": [
           "public void setGeolocation(GeoCoords coords);"
+        ]
+      }
+    },
+    {
+      "id": 240,
+      "section": "Page",
+      "description": "Grant, deny or reset a permission",
+      "wire": "vibium:page.setPermission",
+      "cli": "vibium permission <name> <state>",
+      "mcp": "browser_set_permission",
+      "javascript": "page.setPermission(name, state, opts?)",
+      "python": "page.set_permission(name, state, origin=None)",
+      "java": "page.setPermission(name, state, origin?)",
+      "nightlyOnly": [
+        "cli",
+        "mcp",
+        "javascript",
+        "python",
+        "java"
+      ],
+      "changedInNightly": [],
+      "signatures": {
+        "javascript": [
+          "setPermission(name: string, state: 'granted' | 'denied' | 'prompt', options?: {\n    origin?: string;\n}): Promise<void>;"
+        ],
+        "python": [
+          "set_permission(name: str, state: str, origin: Optional[str] = None) -> None"
+        ],
+        "java": [
+          "public void setPermission(String name, String state);",
+          "public void setPermission(String name, String state, String origin);"
         ]
       }
     },

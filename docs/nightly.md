@@ -6,6 +6,8 @@ Vibium publishes automated nightly builds from `main` as GitHub prereleases, ahe
 
 Get a nightly from the [releases page](https://github.com/VibiumDev/vibium/releases) — the `nightly-*` prereleases carry standalone binaries plus npm and Python packages. Nightlies are automated and unsupported.
 
-## No differences
+## New commands
 
-The current nightly has no new commands or flags compared to the npm release.
+| Command | Description |
+| ------- | ----------- |
+| [`vibium permission`](commands/permission.md) | Grant, deny or reset a browser permission for an origin |

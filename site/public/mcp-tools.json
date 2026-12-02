@@ -2262,6 +2262,42 @@
       "nightlyOnly": false
     },
     {
+      "name": "browser_set_permission",
+      "description": "Grant, deny or reset a browser permission (geolocation, notifications, camera, microphone, ...) for an origin, so a page that asks for it gets an answer without a prompt",
+      "inputSchema": {
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "description": "Permission name, e.g. \"geolocation\", \"notifications\", \"camera\", \"microphone\", \"clipboard-read\". The browser decides which names it knows",
+            "type": "string"
+          },
+          "origin": {
+            "description": "Origin the permission applies to, e.g. \"https://example.com\" (default: the current page's origin)",
+            "type": "string"
+          },
+          "page": {
+            "description": "Page id (from browser_new_page or browser_list_pages) that pins this call to that page instead of the globally current one. Concurrent callers sharing this server should create their own page and pass its id on every call.",
+            "type": "string"
+          },
+          "state": {
+            "description": "granted or denied answers the request; prompt resets it to asking",
+            "enum": [
+              "granted",
+              "denied",
+              "prompt"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "name",
+          "state"
+        ],
+        "type": "object"
+      },
+      "nightlyOnly": true
+    },
+    {
       "name": "browser_set_content",
       "description": "Replace the page HTML content",
       "inputSchema": {
