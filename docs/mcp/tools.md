@@ -357,7 +357,7 @@ Close a browser page by id or index (default: current page)
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
-| `index` | number | no | Page index to close (default: 0, the current page); ignored when a page id is given |
+| `index` | number | no | Page index to close; omit to close the current page; ignored when a page id is given |
 | `page` | string | no | Page id (from browser_new_page or browser_list_pages) that pins this call to that page instead of the globally current one. Concurrent callers sharing this server should create their own page and pass its id on every call. |
 
 ### `browser_hover`
