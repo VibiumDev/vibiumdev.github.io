@@ -1,0 +1,22 @@
+.vb-menu{display:none;position:static}
+.vb-menu>summary{list-style:none}
+.vb-menu>summary::-webkit-details-marker{display:none}
+.vb-menu .vb-x{display:none}
+.vb-menu[open] .vb-x{display:block}
+.vb-menu[open] .vb-bars{display:none}
+@media (max-width: 900px){.vb-links{display:none !important}.vb-menu{display:block}}
+body{margin:0;background:#0F1013}
+a{color:#F5B544}a:hover{color:#FFD27F}
+.vp-range{-webkit-appearance:none;appearance:none;display:block;width:100%;height:6px;margin:22px 0 10px;border-radius:3px;background:#2A2D35;outline:none;cursor:pointer}
+.vp-range:focus-visible{outline:2px solid #F5B544;outline-offset:8px}
+.vp-range::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:26px;height:26px;border-radius:50%;background:#F5822A;border:3px solid #F3F1EC;box-shadow:0 0 0 5px rgba(245,130,42,0.2);cursor:pointer}
+.vp-range::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#F5822A;border:3px solid #F3F1EC;box-shadow:0 0 0 5px rgba(245,130,42,0.2);cursor:pointer}
+.vp-range-own::-webkit-slider-thumb{background:#E4E4E7;border-color:#0F1013;box-shadow:0 0 0 5px rgba(228,228,231,0.14)}
+.vp-range-own::-moz-range-thumb{background:#E4E4E7;border-color:#0F1013;box-shadow:0 0 0 5px rgba(228,228,231,0.14)}
+.vp-adv>summary{list-style:none}
+.vp-adv>summary::-webkit-details-marker{display:none}
+.vp-adv>summary::before{content:"\25B8";margin-right:8px;display:inline-block;transition:transform .15s}
+.vp-adv[open]>summary::before{transform:rotate(90deg)}
+@media (min-width: 1000px){.vp-summary{position:sticky;top:24px}}
+@media (max-width: 640px){.vp-presets{display:grid !important;grid-template-columns:1fr 1fr;gap:8px !important}.vp-preset{border-radius:12px !important;white-space:normal !important;text-align:left;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:2px;padding:10px 14px !important;min-height:56px !important}.vp-preset-price{margin-left:0 !important;font-size:13px}.vp-preset:first-child{grid-column:1 / -1;flex-direction:row;align-items:baseline;justify-content:flex-start;gap:8px;min-height:44px !important}}
+@media (prefers-reduced-motion: reduce){.vp-adv>summary::before{transition:none}}

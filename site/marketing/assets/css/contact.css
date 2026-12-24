@@ -1,0 +1,11 @@
+.vb-menu{display:none;position:static}
+.vb-menu>summary{list-style:none}
+.vb-menu>summary::-webkit-details-marker{display:none}
+.vb-menu .vb-x{display:none}
+.vb-menu[open] .vb-x{display:block}
+.vb-menu[open] .vb-bars{display:none}
+@media (max-width: 900px){.vb-links{display:none !important}.vb-menu{display:block}}
+body{margin:0;background:#0F1013}
+a{color:#F5B544}a:hover{color:#FFD27F}
+.ct-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);grid-template-areas:"intro form" "extra form";gap:40px 72px;align-items:start}
+@media (max-width: 860px){.ct-grid{grid-template-columns:minmax(0,1fr);grid-template-areas:"intro" "form" "extra";gap:40px}}

@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="favicon-512.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<style>@font-face{font-family:'Rajdhani';font-style:normal;font-weight:600;font-display:swap;src:url(assets/fonts/rajdhani-semibold.woff) format('woff')}@font-face{font-family:'Rajdhani';font-style:normal;font-weight:700;font-display:swap;src:url(assets/fonts/rajdhani-bold.woff) format('woff')}@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/ibm-plex-sans-400.woff) format('woff')}@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:500;font-display:swap;src:url(assets/fonts/ibm-plex-sans-500.woff) format('woff')}@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:600;font-display:swap;src:url(assets/fonts/ibm-plex-sans-600.woff) format('woff')}@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:700;font-display:swap;src:url(assets/fonts/ibm-plex-sans-700.woff) format('woff')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/ibm-plex-mono-400.woff) format('woff')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(assets/fonts/ibm-plex-mono-500.woff) format('woff')}</style>
+<title>Vibium Playground</title>
+<meta name="description" content="A simulated phone on a Vibium Roadie, in your browser. Watch a test run, take over, try the three hardware setups, or let your agent drive it with WebMCP.">
+<link rel="canonical" href="https://vibium.com/playground.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vibium">
+<meta property="og:title" content="Vibium Playground">
+<meta property="og:description" content="A simulated phone on a Vibium Roadie, in your browser. Watch a test run, take over, try the three hardware setups, or let your agent drive it with WebMCP.">
+<meta property="og:url" content="https://vibium.com/playground.html">
+<link rel="alternate" type="text/markdown" href="playground.md" title="Vibium Playground (Markdown)">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://vibium.com/playground.html","url":"https://vibium.com/playground.html","name":"Vibium Playground","description":"A simulated phone on a Vibium Roadie, in your browser. Watch a test run, take over, try the three hardware setups, or let your agent drive it with WebMCP.","inLanguage":"en","dateModified":"2026-12-23","isPartOf":{"@type":"WebSite","name":"Vibium","url":"https://vibium.com/"},"publisher":{"@type":"Organization","name":"Vibium, Inc.","url":"https://vibium.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://vibium.com/"},{"@type":"ListItem","position":2,"name":"Playground","item":"https://vibium.com/playground.html"}]}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EKPFFWY13G"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});gtag('js',new Date());gtag('config','G-EKPFFWY13G',{allow_google_signals:false,allow_ad_personalization_signals:false});</script>
+<link rel="stylesheet" href="assets/css/site.css?v=6e40c0a391">
+<link rel="stylesheet" href="assets/css/playground.css?v=f03e247990">
+<script src="./support.js?v=69fb41f325"></script>
+<script src="assets/three.js?v=d60e8d28db"></script>
+</head>
+<body>
+<noscript data-content>
+<h1>Playground</h1>
+<p>A phone on a Vibium Roadie, running a test. Watch, pick another, or take over: click the screen to tap, click a side button to press it, drag to swipe or to aim in Slingbot.</p>
+<p>Adds a robot that taps the glass with a stylus, for when USB input isn't there. <a href="./#setups">Why three setups?</a></p>
+<h2>Try this with your agent</h2>
+<ol>
+<li>
+<h3>Try the demo phone</h3>
+</li>
+</ol>
+<p>No install or phone needed. Paste this into an agent that can use a browser:</p>
+<p>"Go to vibium.com/playground and use the demo phone there: run Soundcheck on the speaker and the mic, then text Vibium for a sign-in code. Tell me whether the phone heard itself, and the code."</p>
+<ol>
+<li>
+<h3>Get a phone</h3>
+</li>
+</ol>
+<p><a href="contact.html#early-access">Get started</a>, and we'll set up a phone and connect it to your agent.</p>
+<ol>
+<li>
+<h3>Then one prompt does the rest</h3>
+</li>
+</ol>
+<p>Paste this into Claude Code, Codex, Antigravity, OpenCode or your own agent. It installs Vibium, then runs the phone's speaker and microphone end to end with Soundcheck:</p>
+<p>"Install Vibium from github.com/VibiumDev/vibium: run <code>npm install -g vibium</code>, then <code>vibium setup --non-interactive</code>, and add its MCP server, <code>npx -y vibium mcp</code>, to your config. Then, on my Vibium phone, open soundcheck.vibium.dev and run the Mic test: use <code>vibium say</code> to speak ‘Come here, Watson’ into the phone's microphone, let the test play the recording back, and use <code>vibium listen</code> to check that ‘Come here, Watson’ came out. Tell me what you heard."</p>
+<p>Or add Vibium to your agent yourself:</p>
+<p>Claude Code <code>claude mcp add vibium -- npx -y vibium mcp</code></p>
+<p>Codex <code>codex mcp add vibium -- npx -y vibium mcp</code></p>
+<p>Antigravity <code>agy mcp add vibium -- npx -y vibium mcp</code></p>
+<p>OpenCode <code>opencode mcp add vibium -- npx -y vibium mcp</code></p>
+<h2>Ready to give your agent a real phone?</h2>
+<p><a href="contact.html#early-access">Get started</a> <a href="./#setups">See the hardware</a></p>
+</noscript>
+<x-dc>
+<helmet>
+
+</helmet>
+<div class="s83">
+<header class="s2">
+<nav aria-label="Main" class="s3">
+<a href="./" class="s4">
+<img src="assets/vibium-logo.svg" alt="Vibium" width="99" height="26" class="s5">
+</a>
+<div class="vb-links s6">
+<a href="./#how" class="s7">Features</a>
+<a href="./#setups" class="s7">Hardware</a>
+<a href="pricing.html" class="s7">Pricing</a>
+<a href="playground.html" aria-current="page" class="s84">Playground</a>
+<a href="faq.html" class="s7">FAQ</a>
+<a href="about.html" class="s7">About</a>
+<a href="https://vibium.com/docs/" class="s7">Docs</a>
+<a href="contact.html#early-access" style="background: {{accent}}" class="s8">Get started</a>
+</div>
+<details class="vb-menu">
+<summary aria-label="Menu" class="s9"><svg class="vb-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg><svg class="vb-x" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></summary>
+<div class="s10">
+<a href="./#how" class="s11">Features</a>
+<a href="./#setups" class="s11">Hardware</a>
+<a href="pricing.html" class="s11">Pricing</a>
+<a href="playground.html" aria-current="page" class="s85">Playground</a>
+<a href="faq.html" class="s11">FAQ</a>
+<a href="about.html" class="s11">About</a>
+<a href="https://vibium.com/docs/" class="s11">Docs</a>
+<a href="contact.html#early-access" style="background: {{accent}}" class="s12">Get started</a>
+</div>
+</details>
+</nav>
+</header>
+<section id="top" style="max-width: 1200px; margin: 0 auto; padding: 48px 24px 112px">
+<div class="s86">
+<h1 class="s87">Playground</h1>
+<p class="s88">A phone on a Vibium Roadie, running a test. Watch, pick another, or take over: click the screen to tap, click a side button to press it, drag to swipe or to aim in Slingbot.</p>
+</div>
+<sc-if value="{{r3Gl}}" hint-placeholder-val="{{ true }}">
+<div role="group" aria-label="Pick a test" class="r3-tabs" style="margin-top: 28px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 22px">
+<sc-for list="{{r3TestBtns}}" as="tb" hint-placeholder-count="4"><button type="button" onClick="{{tb.pick}}" aria-pressed="{{tb.pressed}}" style="{{tb.style}}">{{tb.label}}</button></sc-for>
+</div>
+</sc-if>
+<div data-r3-fswrap style="{{r3FsWrap}}">
+<div data-r3-stage class="r3-stage" style="position: relative; margin-top: 20px; height: clamp(540px, 62vw, 740px); border-radius: 16px; overflow: hidden; background: #121418; border: 1px solid #23262D; user-select: none; -webkit-user-select: none; {{r3FsStage}}">
+<div data-r3-live role="group" aria-label="The demo phone's screen, as the robot's camera sees it" style="position: absolute; left: 0; top: 0; width: 196px; height: 426px; transform-origin: 0 0; z-index: 2; visibility: hidden"></div>
+<div data-r3-mirror aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 196px; height: 426px; transform-origin: 0 0; z-index: 1; pointer-events: none; visibility: hidden"></div>
+<canvas data-r3-gl role="img" aria-label="A touchscreen robot over a phone on a Vibium Roadie. Its camera's view is in the corner." style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; display: block; z-index: 3; outline: none; cursor: grab; touch-action: pan-y"></canvas>
+<canvas data-r3-ov aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 10px; height: 10px; z-index: 4; pointer-events: none"></canvas>
+<div data-r3-camlabel aria-hidden="true" style="position: absolute; left: 0; top: 0; z-index: 4; pointer-events: none; visibility: hidden; display: flex; align-items: center; gap: 6px; font-size: 11px; font-weight: 600; color: rgba(255,255,255,0.88); text-shadow: 0 1px 2px rgba(0,0,0,0.6)"><span class="r3-rec" style="display: block; width: 7px; height: 7px; border-radius: 50%; background: #E5484D"></span>{{r3CamLabel}}</div>
+<sc-if value="{{r3Gl}}" hint-placeholder-val="{{ true }}">
+<div data-r3-ui class="r3-script" aria-live="polite" style="position: absolute; left: 16px; top: 16px; z-index: 5; width: 236px; box-sizing: border-box; padding: 11px 12px 9px; font-size: 12.5px; background: rgba(23,25,30,0.88); border: 1px solid #2A2D35; border-radius: 12px; box-shadow: 0 8px 30px rgba(0,0,0,0.3); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px)">
+<div class="s89"><span style="color: {{accent}}">$</span> {{r3Prompt}}</div>
+<div class="s90">
+<sc-for list="{{r3Steps}}" as="st" hint-placeholder-count="7"><div style="{{st.style}}"><span style="{{st.mark}}">{{st.icon}}</span>{{st.code}}</div></sc-for>
+</div>
+<div class="s91">{{r3Foot}}</div>
+</div>
+<div data-r3-ui style="position: absolute; left: 16px; bottom: 16px; z-index: 5; display: flex; align-items: center; gap: 8px">
+<button type="button" data-r3-help onClick="{{r3HelpToggle}}" aria-label="How to use the demo" aria-expanded="{{r3HelpExp}}" title="How to use the demo" style="flex: 0 0 auto; width: 36px; height: 36px; padding: 0; border-radius: 50%; background: rgba(23,25,30,0.88); border: 1px solid #2A2D35; color: #F3F1EC; font-family: inherit; font-size: 15px; font-weight: 600; cursor: pointer; box-shadow: 0 8px 30px rgba(0,0,0,0.3)">?</button>
+<button type="button" aria-label="Zoom out" title="Zoom out" onClick="{{r3ZoomOut}}" class="s19"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7h9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg></button>
+<button type="button" aria-label="Zoom in" title="Zoom in" onClick="{{r3ZoomIn}}" class="s19"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7h9M7 2.5v9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg></button>
+<button type="button" class="r3-cam-btn" onClick="{{r3CamToggle}}" aria-label="{{r3CamBtnLabel}}" aria-pressed="{{r3CamPressed}}" title="{{r3CamBtnLabel}}" style="flex: 0 0 auto; width: 36px; height: 36px; padding: 0; border-radius: 50%; background: rgba(23,25,30,0.88); border: 1px solid #2A2D35; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 8px 30px rgba(0,0,0,0.3); margin-left: 6px; color: {{r3CamColor}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5A2.5 2.5 0 0 1 5.5 6h2l1.5-2h6l1.5 2h2A2.5 2.5 0 0 1 21 8.5v9a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5z"></path><circle cx="12" cy="13" r="3.5"></circle></svg></button>
+<button type="button" onClick="{{r3ScriptToggle}}" aria-label="{{r3ScriptBtnLabel}}" aria-pressed="{{r3ScriptPressed}}" title="{{r3ScriptBtnLabel}}" style="color: {{r3ScriptColor}}" class="s92"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="5 16 10 11 5 6"></polyline><line x1="12" y1="18" x2="19" y2="18"></line></svg></button>
+<sc-if value="{{r3ShowPlay}}" hint-placeholder-val="{{ false }}">
+<button type="button" onClick="{{r3Play}}" style="background: {{accent}}" class="s20">Play demo</button>
+</sc-if>
+<sc-if value="{{r3HelpOpen}}" hint-placeholder-val="{{ false }}">
+<div role="note" class="s21">{{r3Hint}}</div>
+</sc-if>
+</div>
+</sc-if>
+<sc-if value="{{r3Gl}}" hint-placeholder-val="{{ true }}">
+<div role="group" aria-label="Pick a setup" class="r3-seg" data-r3-ui style="display: inline-flex; padding: 3px; gap: 2px; background: rgba(23,25,30,0.88); border: 1px solid #2A2D35; border-radius: 11px; box-shadow: 0 8px 30px rgba(0,0,0,0.35)">
+<sc-for list="{{r3SetupBtns}}" as="sb" hint-placeholder-count="3"><button type="button" onClick="{{sb.pick}}" aria-pressed="{{sb.pressed}}" style="{{sb.style}}"><span class="r3-lg">{{sb.label}}</span><span class="r3-sm">{{sb.short}}</span></button></sc-for>
+</div>
+</sc-if>
+<button type="button" data-r3-full-btn data-r3-ui onClick="{{r3ToggleFull}}" aria-label="{{r3FullLabel}}" title="{{r3FullLabel}}" style="position: absolute; right: 64px; top: 16px; z-index: 6; width: 40px; height: 40px; padding: 0; border-radius: 50%; background: rgba(23,25,30,0.88); border: 1px solid #2A2D35; color: #F3F1EC; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 8px 30px rgba(0,0,0,0.35)">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><sc-if value="{{r3FullOff}}" hint-placeholder-val="{{ true }}"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"></path></sc-if><sc-if value="{{r3FullOn}}" hint-placeholder-val="{{ false }}"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"></path></sc-if></svg>
+</button>
+<button type="button" data-r3-sound data-r3-ui onClick="{{soundToggle}}" aria-label="{{soundLabel}}" aria-pressed="{{soundPressed}}" title="{{soundLabel}}" style="position: absolute; right: 16px; top: 16px; z-index: 6; width: 40px; height: 40px; padding: 0; border-radius: 50%; background: rgba(23,25,30,0.88); border: 1px solid #2A2D35; color: {{soundColor}}; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 8px 30px rgba(0,0,0,0.35)">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"></path><sc-if value="{{soundOn}}" hint-placeholder-val="{{ false }}"><path d="M15.5 9a4.5 4.5 0 0 1 0 6"></path><path d="M18 6.5a8 8 0 0 1 0 11"></path></sc-if><sc-if value="{{soundOff}}" hint-placeholder-val="{{ true }}"><path d="M15.5 9l6 6M21.5 9l-6 6"></path></sc-if></svg>
+</button>
+<sc-if value="{{r3NoGl}}" hint-placeholder-val="{{ false }}">
+<div data-r3-ui style="position: absolute; left: 16px; right: 120px; top: 16px; z-index: 5; padding: 10px 14px; font-size: 14px; color: #C9CCD3; background: rgba(23,25,30,0.88); border: 1px solid #2A2D35; border-radius: 12px; box-shadow: 0 8px 30px rgba(0,0,0,0.3); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px)">The 3D robot needs WebGL, which this browser has turned off. You can still use the phone.</div>
+</sc-if>
+</div>
+</div>
+<sc-if value="{{r3Gl}}" hint-placeholder-val="{{ true }}">
+<p class="s93">{{r3SetupNote}} <a href="./#setups">Why three setups?</a></p>
+</sc-if>
+<sc-if value="{{r3SoundNote}}" hint-placeholder-val="{{ false }}">
+<p class="s94">Soundcheck here is simulated. On a real phone in a Roadie, open <a href="https://soundcheck.vibium.dev">soundcheck.vibium.dev</a> and run the whole audio path end to end: <code class="s95">vibium say</code> speaks into the phone&#39;s microphone, the Mic test plays it back, and <code class="s95">vibium listen</code> confirms the same words came out.</p>
+</sc-if>
+<div class="s96">
+<div class="s97">
+<div class="s98">
+<h2 class="s99">Try this with your agent</h2>
+<ol class="s100">
+<li class="s101">
+<span aria-hidden="true" class="s102">1</span>
+<div class="s103">
+<h3 class="s104">Try the demo phone</h3>
+<p class="s105">No install or phone needed. Paste this into an agent that can use a browser:</p>
+<p class="s106">"Go to vibium.com/playground and use the demo phone there: run Soundcheck on the speaker and the mic, then text Vibium for a sign-in code. Tell me whether the phone heard itself, and the code."</p>
+<div class="s107"><button type="button" onClick="{{copyPlay}}" class="s108">{{playLabel}}</button></div>
+</div>
+</li>
+<li class="s101">
+<span aria-hidden="true" class="s102">2</span>
+<div class="s103">
+<h3 class="s104">Get a phone</h3>
+<p class="s105"><a href="contact.html#early-access">Get started</a>, and we&#39;ll set up a phone and connect it to your agent.</p>
+</div>
+</li>
+<li class="s101">
+<span aria-hidden="true" class="s102">3</span>
+<div class="s103">
+<h3 class="s104">Then one prompt does the rest</h3>
+<p class="s105">Paste this into Claude Code, Codex, Antigravity, OpenCode or your own agent. It installs Vibium, then runs the phone&#39;s speaker and microphone end to end with Soundcheck:</p>
+<p class="s106">"Install Vibium from github.com/VibiumDev/vibium: run <code class="s109">npm install <span class="s110">-g</span> vibium</code>, then <code class="s109">vibium setup <span class="s110">--non-interactive</span></code>, and add its MCP server, <code class="s109">npx <span class="s110">-y</span> vibium mcp</code>, to your config. Then, on my Vibium phone, open soundcheck.vibium.dev and run the Mic test: use <code class="s109">vibium say</code> to speak ‘Come here, Watson’ into the phone&#39;s microphone, let the test play the recording back, and use <code class="s109">vibium listen</code> to check that ‘Come here, Watson’ came out. Tell me what you heard."</p>
+<div class="s111">
+<button type="button" onClick="{{copyInstall}}" class="s108">{{installLabel}}</button>
+</div>
+<div class="s112">Or add Vibium to your agent yourself:</div>
+<div class="s113"><div class="s114"><span class="s115">Claude Code</span><code class="s109">claude mcp add vibium -- npx <span class="s110">-y</span> vibium mcp</code></div><div class="s114"><span class="s115">Codex</span><code class="s109">codex mcp add vibium -- npx <span class="s110">-y</span> vibium mcp</code></div><div class="s114"><span class="s115">Antigravity</span><code class="s109">agy mcp add vibium -- npx <span class="s110">-y</span> vibium mcp</code></div><div class="s114"><span class="s115">OpenCode</span><code class="s109">opencode mcp add vibium -- npx <span class="s110">-y</span> vibium mcp</code></div></div>
+</div>
+</li>
+</ol>
+</div>
+</div>
+</div>
+<div class="s116">
+<h2 class="s117">Ready to give your agent a real phone?</h2>
+<div class="s118">
+<a href="contact.html#early-access" style="background: {{accent}}" class="s17">Get started</a>
+<a href="./#setups" class="s119">See the hardware</a>
+</div>
+</div>
+</section>
+<footer class="s75">
+<div class="s76">
+<div class="s77">
+<img src="assets/vibium-logo.svg" alt="Vibium" width="76" height="20" class="s78">
+<span class="s79">Verification tools for AI agents · © Vibium, Inc.</span>
+</div>
+<div class="s80">
+<a href="pricing.html" class="s81">Pricing</a>
+<a href="playground.html" class="s81">Playground</a>
+<a href="faq.html" class="s81">FAQ</a>
+<a href="faq.html#glossary" class="s81">Glossary</a>
+<a href="about.html" class="s81">About</a>
+<a href="support.html" class="s81">Support</a>
+<a href="https://vibium.com/docs/" class="s81">Docs</a>
+<a href="https://github.com/VibiumDev" class="s81">Open source</a>
+<a href="contact.html" class="s81">Contact</a>
+<a href="privacy.html" class="s81">Privacy</a>
+</div>
+<div class="s82">
+<span class="s25">For agents</span>
+<a href="llms.txt" class="s81">llms.txt</a>
+<a href="AGENTS.md" class="s81">AGENTS.md</a>
+<a href="sitemap.md" class="s81">sitemap.md</a>
+<a href=".well-known/agent-skills/index.json" class="s81">Agent skills</a>
+<a href="webmcp.md" class="s81">WebMCP tools</a>
+</div>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#F5822A","options":["#F5822A","#F5B544","#7FD1C6","#B9A6FF"]},"$preview":{"width":1440,"height":2050}}'></script>
+<script src="assets/js/playground.js?v=a5eabb75fe"></script>
+</body>
+</html>

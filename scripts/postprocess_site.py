@@ -4,12 +4,15 @@
 from __future__ import annotations
 
 import datetime as _dt
+import hashlib
 import html
+import json
 import re
+import shutil
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-from build_llms_txt import DOCS, MOVED, metadata, moved_stub, site_origin, strip_frontmatter
+from build_llms_txt import DOCS, MARKETING_DIR, MOVED, metadata, moved_stub, site_origin, strip_frontmatter
 
 
 PRE_RE = re.compile(r"<pre(?P<attrs>[^>]*)data-language=\"(?P<lang>[^\"]+)\"(?P<after>[^>]*)>")
@@ -92,6 +95,40 @@ def write_markdown_mirrors(root: Path, dist: Path, last_updated: str) -> int:
     return count
 
 
+def publish_marketing(dist: Path) -> int:
+    """Copy the home, pricing and other product pages over the built site.
+
+    They are a finished static export (see site/marketing-README.md), so Astro
+    does not build them. This runs after the docs mirrors are written: the
+    export's index.md replaces the README mirror as the home page's Markdown.
+    """
+    shutil.copytree(MARKETING_DIR, dist, dirs_exist_ok=True)
+
+    # The reference generator owns the skills index; add the phone skill to it.
+    skill = MARKETING_DIR / ".well-known" / "agent-skills" / "vibium" / "SKILL.md"
+    text = skill.read_text(encoding="utf-8")
+    description = re.search(r"^description:\s*(.+)$", text, re.M)
+    index_path = dist / ".well-known" / "agent-skills" / "index.json"
+    index = json.loads(index_path.read_text(encoding="utf-8"))
+    index["skills"] = [s for s in index["skills"] if s["name"] != "vibium"] + [
+        {
+            "name": "vibium",
+            "description": description.group(1).strip() if description else "",
+            "url": "/.well-known/agent-skills/vibium/SKILL.md",
+            "license": "Apache-2.0",
+            "sha256": hashlib.sha256(text.encode()).hexdigest(),
+        }
+    ]
+    index_path.write_text(json.dumps(index, indent=2) + "\n", encoding="utf-8")
+    return len(list(MARKETING_DIR.glob("*.html")))
+
+
+def marketing_paths() -> list[str]:
+    """Sitemap paths of the product pages, home page first."""
+    names = sorted(p.name for p in MARKETING_DIR.glob("*.html"))
+    return ["" if n == "index.html" else n for n in sorted(names, key=lambda n: n != "index.html")]
+
+
 def language_class(lang: str) -> str:
     cleaned = re.sub(r"[^a-zA-Z0-9-]+", "-", lang.strip().lower()).strip("-")
     return f"language-{cleaned or 'text'}"
@@ -134,8 +171,8 @@ def add_sitemap_lastmod(dist: Path, last_updated: str) -> int:
     count = 0
     endpoints = "".join(
         f"<url><loc>{site_origin()}/{name}</loc></url>"
-        for name in MACHINE_ENDPOINTS
-        if (dist / name).is_file()
+        for name in (*marketing_paths(), *MACHINE_ENDPOINTS)
+        if (dist / (name or "index.html")).is_file()
     )
     for path in dist.glob("sitemap-*.xml"):
         if path.name == "sitemap-index.xml":
@@ -182,12 +219,13 @@ def main() -> None:
 
     last_updated = today()
     mirror_count = write_markdown_mirrors(root, dist, last_updated)
+    page_count = publish_marketing(dist)
     html_count = postprocess_html(dist)
     sitemap_count = add_sitemap_lastmod(dist, last_updated)
     sitemap_md_count = write_sitemap_markdown(dist)
     print(
         "postprocessed site/dist "
-        f"({mirror_count} markdown mirrors, {html_count} html files, "
+        f"({page_count} product pages, {mirror_count} markdown mirrors, {html_count} html files, "
         f"{sitemap_count} sitemap files, {sitemap_md_count} sitemap.md)"
     )
 

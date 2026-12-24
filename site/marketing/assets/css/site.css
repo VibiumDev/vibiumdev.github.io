@@ -1,0 +1,270 @@
+/* Static styles moved out of the pages' inline style attributes. :not(#_) gives each rule the weight an inline style had. */
+.s1:not(#_){background: #0F1013; color: #F3F1EC; font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 17px; line-height: 1.6; overflow-x: clip}
+.s2:not(#_){border-bottom: 1px solid #23262D}
+.s3:not(#_){position: relative; max-width: 1200px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px}
+.s4:not(#_){display: flex; align-items: center; gap: 0; text-decoration: none; color: #F3F1EC}
+.s5:not(#_){display: block; width: 99px; height: 26px}
+.s6:not(#_){display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; font-size: 15px}
+.s7:not(#_){color: #C9CCD3; text-decoration: none}
+.s8:not(#_){color: #121214; text-decoration: none; font-weight: 600; padding: 10px 18px; border-radius: 8px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center}
+.s9:not(#_){width: 44px; height: 44px; box-sizing: border-box; border: 1px solid #3A3E47; border-radius: 10px; color: #F3F1EC; cursor: pointer; display: flex; align-items: center; justify-content: center}
+.s10:not(#_){position: absolute; left: 16px; right: 16px; top: 76px; z-index: 50; background: #17191E; border: 1px solid #2A2D35; border-radius: 14px; padding: 6px 18px 18px; display: flex; flex-direction: column; box-shadow: 0 16px 40px rgba(0,0,0,0.45)}
+.s11:not(#_){color: #C9CCD3; text-decoration: none; font-size: 17px; padding: 13px 4px; min-height: 48px; box-sizing: border-box; display: flex; align-items: center; border-bottom: 1px solid #2A2D35}
+.s12:not(#_){margin-top: 14px; color: #121214; text-decoration: none; font-weight: 600; font-size: 17px; padding: 14px 20px; border-radius: 10px; min-height: 48px; box-sizing: border-box; display: flex; align-items: center; justify-content: center}
+.s13:not(#_){flex: 1 1 520px; min-width: 0}
+.s14:not(#_){margin: 0; font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: clamp(64px, 9vw, 124px); line-height: 0.9; letter-spacing: -0.01em}
+.s15:not(#_){margin: 28px 0 0; font-size: 21px; line-height: 1.5; color: #C9CCD3; max-width: 560px}
+.s16:not(#_){margin-top: 36px; display: flex; flex-wrap: wrap; gap: 12px}
+.s17:not(#_){color: #121214; text-decoration: none; font-weight: 600; font-size: 17px; padding: 14px 24px; border-radius: 10px; min-height: 48px; box-sizing: border-box; display: inline-flex; align-items: center}
+.s18:not(#_){flex: 1 1 420px; display: flex; flex-direction: column; gap: 12px; min-width: 0}
+.s19:not(#_){flex: 0 0 auto; width: 36px; height: 36px; padding: 0; border-radius: 50%; background: rgba(23,25,30,0.88); border: 1px solid #2A2D35; color: #F3F1EC; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 8px 30px rgba(0,0,0,0.3)}
+.s20:not(#_){border: 0; border-radius: 999px; min-height: 32px; padding: 6px 14px; font-family: inherit; font-size: 13px; font-weight: 600; color: #121214; cursor: pointer}
+.s21:not(#_){position: absolute; left: 0; bottom: 46px; width: max-content; max-width: 270px; padding: 10px 12px; font-size: 13px; line-height: 1.45; color: #C9CCD3; background: rgba(23,25,30,0.96); border: 1px solid #2A2D35; border-radius: 10px; box-shadow: 0 8px 30px rgba(0,0,0,0.35)}
+.s22:not(#_){display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 4px; font-size: 13px}
+.s23:not(#_){margin-top: 4px; display: flex; align-items: center; gap: 14px; padding: 14px 14px 14px 18px; border: 1px solid #2A2D35; border-radius: 12px; background: #17191E}
+.s24:not(#_){margin: 0; flex: 1 1 auto; min-width: 0; font-size: 15px; line-height: 1.5; color: #C9CCD3}
+.s25:not(#_){color: #8D929C}
+.s26:not(#_){flex-shrink: 0; color: #F3F1EC; background: transparent; font-family: inherit; font-weight: 500; font-size: 15px; padding: 0 14px; border-radius: 8px; border: 1px solid #3A3E47; min-height: 44px; cursor: pointer}
+.s27:not(#_){border-top: 1px solid #23262D; border-bottom: 1px solid #23262D; background: #13151A}
+.s28:not(#_){max-width: 1200px; margin: 0 auto; padding: 22px 24px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px 36px; font-size: 15px; color: #A9ADB6; text-align: center}
+.s29:not(#_){display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 36px}
+.s30:not(#_){font-family: 'Rajdhani', sans-serif; font-size: 24px; font-weight: 700; color: #F3F1EC}
+.s31:not(#_){color: #F3F1EC; text-decoration: none; border: 1px solid #3A3E47; border-radius: 999px; padding: 6px 14px; font-size: 13px}
+.s32:not(#_){margin: 0; font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: clamp(38px, 5vw, 56px); line-height: 1; letter-spacing: -0.005em}
+.s33:not(#_){margin-top: 56px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 44px 56px}
+.s34:not(#_){margin: 0 0 8px; font-family: 'IBM Plex Sans', sans-serif; font-size: 21px; font-weight: 700; line-height: 1.25}
+.s35:not(#_){margin: 0; color: #C9CCD3; font-size: 16px}
+.s36:not(#_){margin-top: 56px; border-top: 1px solid #2A2D35; padding-top: 40px; display: flex; flex-wrap: wrap; gap: 24px 56px; align-items: center}
+.s37:not(#_){flex: 1 1 380px; min-width: 0}
+.s38:not(#_){flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 16px}
+.s39:not(#_){display: flex; flex-wrap: wrap; gap: 8px}
+.s40:not(#_){font-size: 14px; padding: 7px 13px; border-radius: 999px; border: 1px solid #3A3E47; color: #F3F1EC}
+.s41:not(#_){display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 15px}
+.s42:not(#_){margin: 16px 0 0; max-width: 680px; color: #C9CCD3; font-size: 18px}
+.s43:not(#_){margin-top: 48px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 48px 40px}
+.s44:not(#_){min-width: 0}
+.s45:not(#_){margin: 0 0 16px; font-size: 21px; font-weight: 700; line-height: 1.25}
+.s46:not(#_){display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 12px; background: #121418; margin-bottom: 18px}
+.s47:not(#_){margin: 10px 0 0; color: #F3F1EC; font-size: 16.5px}
+.s48:not(#_){margin: 12px 0 0; padding-left: 20px; color: #C9CCD3; font-size: 16px}
+.s49:not(#_){margin-top: 8px}
+.s50:not(#_){margin: 44px 0 0; font-size: 17px}
+.s51:not(#_){max-width: 1200px; margin: 0 auto; padding: 96px 24px 0}
+.s52:not(#_){margin-top: 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 28px 40px}
+.s53:not(#_){margin: 0; padding: 0 0 0 16px; font-size: 18px; line-height: 1.5; color: #F3F1EC}
+.s54:not(#_){margin: 28px 0 0; font-size: 18px; color: #C9CCD3}
+.s55:not(#_){flex: 1 1 440px; min-width: 0}
+.s56:not(#_){margin: 0; font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: clamp(38px, 5vw, 56px); line-height: 1; letter-spacing: -0.005em; text-wrap: balance}
+.s57:not(#_){margin: 20px 0 0; color: #C9CCD3; font-size: 18px; max-width: 520px}
+.s58:not(#_){margin: 28px 0 0; padding: 0; list-style: none; display: grid; gap: 10px; color: #F3F1EC}
+.s59:not(#_){display: flex; gap: 10px}
+.s60:not(#_){flex-shrink: 0; margin-top: 5px}
+.s61:not(#_){margin: 28px 0 0; color: #C9CCD3; font-size: 15px}
+.s62:not(#_){margin: 10px 0 0; color: #8D929C; font-size: 15px}
+.s63:not(#_){font-size: 14px; font-weight: 600; color: #A9ADB6; margin-bottom: 6px}
+.s64:not(#_){display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 14px 0; border-top: 1px solid #2A2D35}
+.s65:not(#_){font-weight: 600}
+.s66:not(#_){font-size: 14px; color: #8D929C}
+.s67:not(#_){font-family: 'Rajdhani', sans-serif; font-size: 36px; font-weight: 700; line-height: 1; white-space: nowrap}
+.s68:not(#_){font-family: 'IBM Plex Sans', sans-serif; font-size: 14px; font-weight: 400; color: #8D929C; visibility: hidden}
+.s69:not(#_){font-family: 'IBM Plex Sans', sans-serif; font-size: 14px; font-weight: 400; color: #8D929C}
+.s70:not(#_){margin-top: 18px; color: #121214; text-decoration: none; font-weight: 600; font-size: 17px; padding: 14px 24px; border-radius: 10px; min-height: 50px; box-sizing: border-box; display: flex; align-items: center; justify-content: center}
+.s71:not(#_){margin-top: 10px; color: #F3F1EC; text-decoration: none; font-weight: 500; font-size: 16px; padding: 12px 20px; border-radius: 10px; border: 1px solid #3A3E47; min-height: 48px; box-sizing: border-box; display: flex; align-items: center; justify-content: center}
+.s72:not(#_){margin: 12px 0 0; text-align: center; color: #8D929C; font-size: 14px}
+.s73:not(#_){max-width: 1200px; margin: 0 auto; padding: 8px 24px 96px}
+.s74:not(#_){margin: 0; font-size: 18px; color: #C9CCD3}
+.s75:not(#_){border-top: 1px solid #23262D}
+.s76:not(#_){max-width: 1200px; margin: 0 auto; padding: 32px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 20px 48px; font-size: 14px; color: #8D929C}
+.s77:not(#_){display: flex; flex-direction: column; gap: 10px}
+.s78:not(#_){display: block; width: 76px; height: 20px}
+.s79:not(#_){font-size: 13px; color: #8D929C}
+.s80:not(#_){display: flex; flex-wrap: wrap; gap: 10px 24px; padding-top: 2px; max-width: 720px}
+.s81:not(#_){color: #A9ADB6; text-decoration: none}
+.s82:not(#_){flex: 1 1 100%; display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 20px; padding-top: 18px; border-top: 1px solid #23262D; font-size: 13px}
+.s83:not(#_){background: #0F1013; color: #F3F1EC; font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 17px; line-height: 1.6; min-height: 100vh}
+.s84:not(#_){color: #F3F1EC; text-decoration: none; font-weight: 600}
+.s85:not(#_){font-weight: 600; color: #F3F1EC; text-decoration: none; font-size: 17px; padding: 13px 4px; min-height: 48px; box-sizing: border-box; display: flex; align-items: center; border-bottom: 1px solid #2A2D35}
+.s86:not(#_){max-width: 760px}
+.s87:not(#_){margin: 0; font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: 28px; line-height: 1.1}
+.s88:not(#_){margin: 8px 0 0; font-size: 18px; line-height: 1.5; color: #C9CCD3; max-width: 640px}
+.s89:not(#_){font-family: 'IBM Plex Mono', monospace; font-size: 12.5px; line-height: 1.5; color: #F3F1EC; margin-bottom: 10px; padding-bottom: 10px; border-bottom: 1px solid #2A2D35}
+.s90:not(#_){font-family: 'IBM Plex Mono', monospace; font-size: 12.5px; line-height: 1.5}
+.s91:not(#_){margin-top: 8px; min-height: 16px; font-size: 12px; color: #A9ADB6}
+.s92:not(#_){flex: 0 0 auto; width: 36px; height: 36px; padding: 0; border-radius: 50%; background: rgba(23,25,30,0.88); border: 1px solid #2A2D35; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 8px 30px rgba(0,0,0,0.3)}
+.s93:not(#_){margin: 12px 0 0; font-size: 14px; line-height: 1.5; color: #8D929C; max-width: 640px}
+.s94:not(#_){margin: 8px 0 0; font-size: 14px; line-height: 1.5; color: #8D929C; max-width: 640px}
+.s95:not(#_){font-family: 'IBM Plex Mono', monospace; font-size: 0.92em; color: #C9CCD3}
+.s96:not(#_){margin-top: 96px; display: flex; flex-wrap: wrap; gap: 32px 48px; align-items: flex-start}
+.s97:not(#_){flex: 1 1 480px; min-width: 0}
+.s98:not(#_){background: #17191E; border: 1px solid #2A2D35; border-radius: 12px; padding: 24px; max-width: 620px}
+.s99:not(#_){margin: 0; font-size: 17px; font-weight: 700; color: #F3F1EC}
+.s100:not(#_){margin: 18px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 22px}
+.s101:not(#_){display: flex; gap: 14px}
+.s102:not(#_){flex-shrink: 0; width: 26px; height: 26px; border-radius: 50%; border: 1px solid #3A3E47; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 600; color: #C9CCD3}
+.s103:not(#_){min-width: 0; flex: 1}
+.s104:not(#_){margin: 0; font-size: 16px; font-weight: 600; color: #F3F1EC}
+.s105:not(#_){margin: 6px 0 0; font-size: 15px; color: #A9ADB6}
+.s106:not(#_){margin: 10px 0 0; padding: 12px 14px; border-radius: 8px; background: #121418; border: 1px solid #2A2D35; font-size: 15.5px; line-height: 1.55; color: #F3F1EC}
+.s107:not(#_){margin-top: 10px}
+.s108:not(#_){min-height: 36px; padding: 6px 14px; border-radius: 8px; border: 1px solid #3A3E47; background: transparent; color: #F3F1EC; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer}
+.s109:not(#_){font-family: 'IBM Plex Mono', monospace; font-size: 0.9em; color: #F3F1EC; background: #22252C; border-radius: 4px; padding: 1px 5px}
+.s110:not(#_){white-space: nowrap}
+.s111:not(#_){margin-top: 10px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px}
+.s112:not(#_){margin-top: 14px; font-size: 13.5px; color: #8D929C}
+.s113:not(#_){margin-top: 8px; display: flex; flex-direction: column; gap: 8px; font-size: 13.5px}
+.s114:not(#_){display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px}
+.s115:not(#_){min-width: 92px; color: #A9ADB6}
+.s116:not(#_){margin-top: 72px; padding-top: 56px; border-top: 1px solid #23262D; display: flex; flex-direction: column; align-items: center; gap: 22px; text-align: center}
+.s117:not(#_){margin: 0; font-size: 24px; font-weight: 600; color: #F3F1EC; text-wrap: balance}
+.s118:not(#_){display: flex; flex-wrap: wrap; justify-content: center; gap: 12px}
+.s119:not(#_){color: #F3F1EC; text-decoration: none; font-weight: 500; font-size: 17px; padding: 14px 24px; border-radius: 10px; border: 1px solid #3A3E47; min-height: 48px; box-sizing: border-box; display: inline-flex; align-items: center}
+.s120:not(#_){max-width: 1200px; margin: 0 auto; padding: clamp(36px, 4vw, 56px) 24px 112px}
+.s121:not(#_){margin: 0; font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: clamp(48px, 7vw, 84px); line-height: 0.95; letter-spacing: -0.01em}
+.s122:not(#_){margin: 20px 0 0; color: #C9CCD3; font-size: 19px; max-width: 680px}
+.s123:not(#_){margin-top: 40px; display: flex; flex-wrap: wrap; gap: 8px}
+.s124:not(#_){font: inherit; font-size: 14px; padding: 9px 14px; min-height: 44px; box-sizing: border-box; border-radius: 999px; cursor: pointer; white-space: nowrap; color: #F3F1EC}
+.s125:not(#_){margin-left: 4px}
+.s126:not(#_){margin-top: 32px; display: flex; flex-wrap: wrap; gap: 40px 56px; align-items: flex-start}
+.s127:not(#_){flex: 999 1 560px; min-width: 0}
+.s128:not(#_){display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 16px}
+.s129:not(#_){margin: 0; font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: clamp(30px, 4vw, 40px); line-height: 1.05}
+.s130:not(#_){font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: 22px; white-space: nowrap}
+.s131:not(#_){margin: 24px 0 0; font-size: 14px; font-weight: 600; color: #8D929C}
+.s132:not(#_){margin-top: 10px; border-top: 1px solid #2A2D35; padding: 18px 0}
+.s133:not(#_){display: flex; justify-content: space-between; align-items: baseline; gap: 16px}
+.s134:not(#_){font-weight: 600; font-size: 18px}
+.s135:not(#_){font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: 28px; line-height: 1}
+.s136:not(#_){margin: 4px 0 0; color: #A9ADB6; font-size: 15px}
+.s137:not(#_){margin-top: 10px; display: flex; gap: 12px; align-items: flex-start; color: #C9CCD3; font-size: 15px}
+.s138:not(#_){padding: 0; margin: 0; border: 0; background: transparent; cursor: pointer; display: inline-flex; min-width: 24px; min-height: 26px}
+.s139:not(#_){width: 20px; height: 20px; margin-top: 3px; flex-shrink: 0; box-sizing: border-box; border-radius: 5px; display: inline-flex; align-items: center; justify-content: center}
+.s140:not(#_){cursor: pointer}
+.s141:not(#_){border-top: 1px solid #2A2D35; padding: 18px 0}
+.s142:not(#_){margin: 18px 0 0; font-size: 14px; font-weight: 600; color: #8D929C}
+.s143:not(#_){border-top: 1px solid #2A2D35; padding-top: 14px}
+.s144:not(#_){display: flex; height: 6px; border-radius: 3px; overflow: hidden; background: #2A2D35}
+.s145:not(#_){background: #6B707B}
+.s146:not(#_){background: #C9CCD3}
+.s147:not(#_){margin-top: 8px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 13.5px; color: #A9ADB6}
+.s148:not(#_){margin: 48px 0 0; font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: clamp(30px, 4vw, 40px); line-height: 1.05}
+.s149:not(#_){margin: 8px 0 0; color: #A9ADB6; font-size: 16px}
+.s150:not(#_){margin-top: 16px; border-bottom: 1px solid #2A2D35}
+.s151:not(#_){width: 100%; font: inherit; color: inherit; text-align: left; background: transparent; border: 0; border-top: 1px solid #2A2D35; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; padding: 16px 0; cursor: pointer}
+.s152:not(#_){display: flex; gap: 12px; align-items: flex-start}
+.s153:not(#_){display: block; font-weight: 600}
+.s154:not(#_){display: block; color: #A9ADB6; font-size: 15px}
+.s155:not(#_){margin-top: 32px; background: #17191E; border: 1px solid #2A2D35; border-radius: 14px; padding: 22px 24px}
+.s156:not(#_){margin: 0; font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: 26px; line-height: 1.1}
+.s157:not(#_){margin: 14px 0 0; padding: 0; list-style: none; display: grid; gap: 8px; color: #C9CCD3; font-size: 16px}
+.s158:not(#_){color: #F3F1EC}
+.s159:not(#_){margin-top: 14px; border-top: 1px solid #2A2D35; padding-top: 12px}
+.s160:not(#_){cursor: pointer; color: #C9CCD3; font-size: 15px; min-height: 32px; display: flex; align-items: center}
+.s161:not(#_){display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid #2A2D35; margin-top: 8px}
+.s162:not(#_){color: #A9ADB6; font-size: 15px}
+.s163:not(#_){color: #A9ADB6; font-weight: 600; white-space: nowrap}
+.s164:not(#_){display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid #2A2D35}
+.s165:not(#_){margin: 28px 0 0; color: #A9ADB6; font-size: 15.5px}
+.s166:not(#_){flex: 1 1 360px; min-width: 0; background: #17191E; border: 1px solid #2A2D35; border-radius: 16px; padding: 26px}
+.s167:not(#_){margin: 18px 0 0; color: #A9ADB6; font-size: 14px}
+.s168:not(#_){font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: 56px; line-height: 1}
+.s169:not(#_){margin-top: 10px; display: flex; justify-content: space-between; gap: 12px; font-size: 14px; color: #A9ADB6}
+.s170:not(#_){margin-top: 18px; border-top: 1px solid #2A2D35; padding-top: 16px; display: flex; flex-direction: column; gap: 6px}
+.s171:not(#_){margin: 0; display: flex; gap: 8px; color: #C9CCD3; font-size: 14px}
+.s172:not(#_){margin-top: 16px; display: flex; flex-direction: column; gap: 14px}
+.s173:not(#_){display: flex; justify-content: space-between; align-items: baseline; gap: 12px}
+.s174:not(#_){font-size: 15px}
+.s175:not(#_){font-family: 'Rajdhani', sans-serif; font-weight: 700; white-space: nowrap}
+.s176:not(#_){margin-top: 18px; border-top: 1px solid #3A3E47; padding-top: 14px; display: flex; justify-content: space-between; align-items: baseline}
+.s177:not(#_){font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: 30px}
+.s178:not(#_){position: relative; margin-top: 20px}
+.s179:not(#_){position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden}
+.s180:not(#_){display: block; margin: 0 0 6px; font-size: 14px; font-weight: 600; color: #F3F1EC}
+.s181:not(#_){display: flex; align-items: center; gap: 10px; min-height: 44px; font-size: 14px; color: #C9CCD3; cursor: pointer; margin-top: 4px}
+.s182:not(#_){margin: 10px 0 0; padding: 10px 12px; border-radius: 10px; background: rgba(229,72,77,0.12); color: #FF9A9E; font-size: 14px}
+.s183:not(#_){margin-top: 10px; width: 100%; min-height: 50px; border: 0; border-radius: 10px; color: #121214; font: inherit; font-size: 17px; font-weight: 600; cursor: pointer}
+.s184:not(#_){margin: 10px 0 0; color: #8D929C; font-size: 13.5px}
+.s185:not(#_){color: inherit; text-decoration: underline; text-underline-offset: 3px}
+.s186:not(#_){margin-top: 20px; padding: 16px; border-radius: 12px; background: rgba(46,182,125,0.12); border: 1px solid rgba(46,182,125,0.4)}
+.s187:not(#_){margin: 0; font-weight: 600; color: #F3F1EC}
+.s188:not(#_){margin: 4px 0 0; color: #C9CCD3; font-size: 15px}
+.s189:not(#_){margin: 8px 0 0; color: #8D929C; font-size: 13px}
+.s190:not(#_){margin: 16px 0 0; color: #8D929C; font-size: 13.5px; line-height: 1.55}
+.s191:not(#_){margin: 20px 0 0; color: #C9CCD3; font-size: 19px; max-width: 640px}
+.s192:not(#_){margin-top: 64px; display: flex; flex-wrap: wrap; gap: 8px 48px}
+.s193:not(#_){margin: 0; font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: clamp(30px, 4vw, 40px); line-height: 1.05; flex: 0 1 260px}
+.s194:not(#_){margin: 0; flex: 1 1 560px; min-width: 0}
+.s195:not(#_){border-top: 1px solid #2A2D35; padding: 22px 0}
+.s196:not(#_){font-weight: 600; font-size: 19px; line-height: 1.35}
+.s197:not(#_){margin: 8px 0 0; color: #C9CCD3; max-width: 760px}
+.s198:not(#_){margin: 10px 0 0; padding-left: 20px; display: grid; gap: 6px}
+.s199:not(#_){color: #F3F1EC; font-weight: 600}
+.s200:not(#_){margin: 10px 0 0}
+.s201:not(#_){margin-top: 16px; border: 1px solid #2A2D35; border-radius: 14px; overflow-x: auto}
+.s202:not(#_){width: 100%; min-width: 600px; border-collapse: collapse; font-size: 15.5px}
+.s203:not(#_){background: #17191E}
+.s204:not(#_){text-align: left; padding: 16px 20px; width: 22%}
+.s205:not(#_){position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)}
+.s206:not(#_){text-align: left; padding: 16px 20px; font-weight: 600; color: #C9CCD3}
+.s207:not(#_){text-align: left; padding: 16px 20px; font-weight: 700}
+.s208:not(#_){border-top: 1px solid #2A2D35}
+.s209:not(#_){text-align: left; padding: 16px 20px; font-weight: 500; color: #8D929C}
+.s210:not(#_){padding: 16px 20px; color: #C9CCD3}
+.s211:not(#_){padding: 16px 20px}
+.s212:not(#_){margin: 24px 0 0; color: #C9CCD3; font-size: 19px; max-width: 720px}
+.s213:not(#_){margin-top: 72px; display: flex; flex-wrap: wrap; gap: 32px 64px}
+.s214:not(#_){flex: 1 1 560px; min-width: 0; max-width: 720px}
+.s215:not(#_){margin: 0; color: #C9CCD3; font-size: 18px}
+.s216:not(#_){margin: 18px 0 0; color: #C9CCD3; font-size: 18px}
+.s217:not(#_){margin: 0; padding: 0; list-style: none; flex: 1 1 560px; min-width: 0}
+.s218:not(#_){display: grid; grid-template-columns: 72px 1fr; gap: 4px 24px; border-top: 1px solid #2A2D35; padding: 20px 0}
+.s219:not(#_){font-family: 'IBM Plex Mono', monospace; font-size: 14px; padding-top: 4px}
+.s220:not(#_){font-family: 'Rajdhani', sans-serif; font-size: 27px; font-weight: 700; line-height: 1.1}
+.s221:not(#_){margin: 4px 0 0; color: #C9CCD3; font-size: 16px}
+.s222:not(#_){flex: 1 1 560px; min-width: 0}
+.s223:not(#_){margin: 0 0 20px; color: #C9CCD3; font-size: 18px; max-width: 720px}
+.s224:not(#_){display: flex; flex-wrap: wrap; gap: 16px}
+.s225:not(#_){flex: 1 1 240px; min-width: 0; background: #17191E; border: 1px solid #2A2D35; border-radius: 14px; padding: 24px}
+.s226:not(#_){margin: 0 0 6px; font-size: 20px; font-weight: 700}
+.s227:not(#_){margin: 0 0 14px; color: #C9CCD3; font-size: 16px}
+.s228:not(#_){margin: 0; flex: 1 1 560px; color: #C9CCD3; font-size: 18px}
+.s229:not(#_){margin-top: 40px; background: #17191E; border: 1px solid #2A2D35; border-radius: 16px; padding: 28px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px}
+.s230:not(#_){flex: 1 1 420px; min-width: 0}
+.s231:not(#_){margin: 10px 0 0; color: #C9CCD3}
+.s232:not(#_){margin: 0; font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: clamp(30px, 4vw, 40px); line-height: 1.05; margin-top: 72px}
+.s233:not(#_){margin-top: 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 16px}
+.s234:not(#_){background: #17191E; border: 1px solid #2A2D35; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 8px}
+.s235:not(#_){margin: 0; font-size: 19px; font-weight: 700; line-height: 1.3}
+.s236:not(#_){margin: 0; color: #C9CCD3; font-size: 15.5px}
+.s237:not(#_){margin-top: auto; font-size: 15px}
+.s238:not(#_){margin-top: 56px; display: flex; flex-wrap: wrap; gap: 8px 48px; border-top: 1px solid #2A2D35; padding-top: 24px; color: #C9CCD3}
+.s239:not(#_){margin: 0; flex: 1 1 420px}
+.s240:not(#_){grid-area: intro; min-width: 0}
+.s241:not(#_){margin: 20px 0 0; color: #C9CCD3; font-size: 19px; max-width: 520px}
+.s242:not(#_){margin: 40px 0 0; padding: 0; list-style: none; display: grid; gap: 14px; max-width: 480px}
+.s243:not(#_){display: grid; grid-template-columns: 28px 1fr; gap: 12px; align-items: start}
+.s244:not(#_){width: 28px; height: 28px; border-radius: 50%; border: 1px solid #3A3E47; display: flex; align-items: center; justify-content: center; font-size: 13px}
+.s245:not(#_){color: #C9CCD3; padding-top: 2px}
+.s246:not(#_){grid-area: extra; min-width: 0}
+.s247:not(#_){margin: 0; color: #C9CCD3; font-size: 16px; max-width: 480px}
+.s248:not(#_){grid-area: form; min-width: 0; background: #17191E; border: 1px solid #2A2D35; border-radius: 16px; padding: 28px}
+.s249:not(#_){position: relative; display: flex; flex-direction: column; gap: 18px}
+.s250:not(#_){color: #8D929C; font-weight: 400}
+.s251:not(#_){padding: 12px 14px; border-radius: 10px; border: 1px solid #2A2D35; background: #121418; font-size: 14px; color: #C9CCD3}
+.s252:not(#_){font-weight: 600; color: #F3F1EC; margin-bottom: 4px}
+.s253:not(#_){white-space: pre-line}
+.s254:not(#_){display: flex; align-items: center; gap: 10px; min-height: 44px; font-size: 14px; color: #C9CCD3; cursor: pointer; margin: -8px 0}
+.s255:not(#_){margin: 0; padding: 10px 12px; border-radius: 10px; background: rgba(229,72,77,0.12); color: #FF9A9E; font-size: 15px}
+.s256:not(#_){min-height: 50px; border: 0; border-radius: 10px; color: #121214; font: inherit; font-size: 17px; font-weight: 600; cursor: pointer}
+.s257:not(#_){margin: 0; color: #8D929C; font-size: 13.5px}
+.s258:not(#_){text-align: center; padding: 24px 8px}
+.s259:not(#_){width: 52px; height: 52px; margin: 0 auto; border-radius: 50%; background: #2EB67D; display: flex; align-items: center; justify-content: center}
+.s260:not(#_){margin: 0; font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: clamp(30px, 4vw, 40px); line-height: 1.05; margin-top: 16px}
+.s261:not(#_){margin: 12px 0 0; color: #8D929C; font-size: 13.5px}
+.s262:not(#_){margin: 20px 0 0; color: #8D929C; font-size: 15px}
+.s263:not(#_){margin-top: 56px}
+.s264:not(#_){border-top: 1px solid #2A2D35; padding: 28px 0; display: flex; flex-wrap: wrap; gap: 8px 48px}
+.s265:not(#_){margin: 0; flex: 0 1 260px; font-size: 21px; font-weight: 700; line-height: 1.3}
+.s266:not(#_){flex: 1 1 560px; min-width: 0; color: #C9CCD3; max-width: 760px}
+.s267:not(#_){margin: 0}
+.s268:not(#_){margin: 12px 0 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px}
+.s269:not(#_){margin: 12px 0 0}

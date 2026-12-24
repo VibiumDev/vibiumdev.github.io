@@ -60,6 +60,19 @@ beats CSS selectors. Every command accepts `--json` and prints an
 the operation completes, regardless of verdict — inspect `result.status`.
 Full contract: [Scripting and Agents](https://vibium.com/docs/scripting.md).
 
+## Real phones
+
+Vibium Station gives agents dedicated real iPhones and Androids, open source to
+run yourself or hosted per phone. See [the overview](https://vibium.com/index.md),
+[pricing](https://vibium.com/pricing.md) and
+[the phone skill](https://vibium.com/.well-known/agent-skills/vibium/SKILL.md).
+To try it with no install, the demo phone on the home page and in the
+[Playground](https://vibium.com/playground.md) registers
+[WebMCP tools](https://vibium.com/webmcp.md).
+
+Use Vibium only for building, testing and verifying software you own or are
+authorized to test.
+
 ## Machine-readable docs
 
 - [llms.txt](https://vibium.com/llms.txt) — curated Markdown index of the docs

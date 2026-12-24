@@ -36,33 +36,58 @@ async function docsPages() {
     .filter((page) => page !== 'docs' && !(page in MOVED));
 }
 
-test('homepage is the Vibium landing page and links to docs', async () => {
+const PRODUCT_PAGES = ['index', 'playground', 'pricing', 'faq', 'about', 'support', 'contact', 'privacy'];
+
+test('homepage is the Vibium Station page and links to docs', async () => {
   const html = await readBuilt('index.html');
 
-  assert.match(html, /The verification layer for coding agents/);
-  assert.match(html, /app\.loops\.so\/api\/newsletter-form/);
-  assert.match(html, /cmj0qy2u60s8s0y0icsxtqeqq/);
-  assert.match(html, /href="\/docs\/"/);
-  assert.match(html, /Subscribe for Vibium updates/);
-  assert.match(html, /Vibium links/);
-  for (const path of ['cli', 'mcp', 'libraries/javascript', 'libraries/python', 'libraries/java']) {
-    assert.ok(html.includes(`href="/docs/${path}/"`), `homepage does not link to /docs/${path}/`);
+  assert.match(html, /<title>Vibium: Phones for Agents<\/title>/);
+  assert.match(html, /href="https:\/\/vibium\.com\/docs\/"/);
+  assert.match(html, /href="pricing\.html"/);
+});
+
+test('product pages publish agent-readable metadata', async () => {
+  for (const page of PRODUCT_PAGES) {
+    const html = await readBuilt(`${page}.html`);
+    const path = page === 'index' ? '' : `${page}.html`;
+    assert.ok(html.includes(`<link rel="canonical" href="https://vibium.com/${path}">`), `canonical on ${page}`);
+    assert.ok(html.includes(`<link rel="alternate" type="text/markdown" href="${page}.md"`), `Markdown link on ${page}`);
+    assert.match(html, /<script type="application\/ld\+json">/);
+    assert.match(html, /"dateModified":"\d{4}-\d{2}-\d{2}"/);
+    assert.match(html, /G-EKPFFWY13G/);
+    assert.match(html, /href="faq\.html#glossary"|id="glossary"/);
+    assert.match(await readBuilt(`${page}.md`), /^---\ntitle: /);
   }
 });
 
-test('homepage publishes agent-readable metadata', async () => {
-  const html = await readBuilt('index.html');
+test('every local file a product page uses is published', async () => {
+  for (const page of PRODUCT_PAGES) {
+    const html = await readBuilt(`${page}.html`);
+    for (const [, ref] of html.matchAll(/(?:href|src)="([^"{]+)"/g)) {
+      if (/^(https?:|mailto:|#|data:)/.test(ref)) continue;
+      const path = ref.replace(/[?#].*$/, '').replace(/^\.\//, '') || 'index.html';
+      assert.equal(await exists(path), true, `${page}.html uses ${ref}, which is not published`);
+    }
+  }
+});
 
-  assert.match(html, /<link rel="canonical" href="https:\/\/vibium\.com\/">/);
-  assert.match(
-    html,
-    /<link rel="alternate" type="text\/markdown" href="\/llms\/README\.md">/
-  );
-  assert.match(html, /<script type="application\/ld\+json">/);
-  assert.match(html, /"@type":"WebSite"/);
-  assert.match(html, /"@type":"BreadcrumbList"/);
-  assert.match(html, /"dateModified":"\d{4}-\d{2}-\d{2}"/);
-  assert.match(html, /<a href="\/docs\/concepts\/">Glossary<\/a>/);
+test('product pages are in the sitemap', async () => {
+  const sitemap = await readBuilt('sitemap-0.xml');
+  for (const page of PRODUCT_PAGES) {
+    const path = page === 'index' ? '' : `${page}.html`;
+    assert.ok(sitemap.includes(`<loc>https://vibium.com/${path}</loc>`), `${page} is not in the sitemap`);
+  }
+});
+
+test('both forms post to the form server', async () => {
+  for (const page of ['contact', 'pricing']) {
+    assert.match(await readBuilt(`assets/js/${page}.js`), /https:\/\/forms\.vibium\.com\/contact/);
+  }
+});
+
+test('the phone skill joins the skills index', async () => {
+  const { skills } = JSON.parse(await readBuilt('.well-known/agent-skills/index.json'));
+  assert.deepEqual(skills.map((skill) => skill.name), ['browser', 'check', 'vibium']);
 });
 
 test('AGENTS.md is published with the required sections', async () => {
