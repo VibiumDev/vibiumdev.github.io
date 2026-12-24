@@ -19,6 +19,11 @@
 <meta property="og:title" content="Vibium FAQ">
 <meta property="og:description" content="Answers about Vibium Station: real phones versus simulators, how agents control and see the phone, setup, billing, open source, and a glossary of terms.">
 <meta property="og:url" content="https://vibium.com/faq.html">
+<meta property="og:image" content="https://vibium.com/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Phones for agents. A phone on a Vibium Roadie.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="text/markdown" href="faq.md" title="Vibium FAQ (Markdown)">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://vibium.com/faq.html","url":"https://vibium.com/faq.html","name":"Vibium FAQ","description":"Answers about Vibium Station: real phones versus simulators, how agents control and see the phone, setup, billing, open source, and a glossary of terms.","inLanguage":"en","dateModified":"2026-12-23","isPartOf":{"@type":"WebSite","name":"Vibium","url":"https://vibium.com/"},"publisher":{"@type":"Organization","name":"Vibium, Inc.","url":"https://vibium.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://vibium.com/"},{"@type":"ListItem","position":2,"name":"FAQ","item":"https://vibium.com/faq.html"}]}]}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-EKPFFWY13G"></script>
@@ -50,7 +55,7 @@
 </ul>
 <p>Our hosted Vibium Station gives your own phones that reach and that record. If you'd rather not wire, power and look after the phones either, we can do that too.</p>
 <h3>Why not just use a remote KVM?</h3>
-<p>A remote KVM is a good, inexpensive way to reach a computer's screen, keyboard and mouse over the network. Vibium is built for agents working real phones. Each phone is dedicated, with its own number for calls, texts and sign-in codes. Your agent drives it over MCP, the CLI or the SDKs, every session is recorded, and with hosted or managed phones we keep the phone and its Roadie running for you. And with the push button module, camera and touchscreen robot, your agent can press the phone's own side buttons, see the real screen and tap the glass, so it can get through a reboot or a locked screen without a person in the room.</p>
+<p>A remote KVM is a good, inexpensive way to reach a computer's screen, keyboard and mouse over the network. Vibium is built for agents working real phones. Each phone is dedicated, with its own number for calls, texts and sign-in codes. Your agent drives it over MCP, the CLI or the SDKs and can record any session, and with hosted or managed phones we keep the phone and its Roadie running for you. And with the push button module, camera and touchscreen robot, your agent can press the phone's own side buttons, see the real screen and tap the glass, so it can get through a reboot or a locked screen without a person in the room.</p>
 <h3>Are these shared devices?</h3>
 <p>No. Each phone is yours for as long as you keep it. Nobody else uses it, and it isn't wiped between sessions.</p>
 <h3>Where are the phones?</h3>
@@ -71,7 +76,7 @@
 <h3>Is anything installed on the phone?</h3>
 <p>Not by default. We control each phone from the outside in, with screen capture, audio, touch and keys, the way a person would. Anything we add later, such as WebDriverAgent for lower-level access or a monitor for CPU, GPU, battery and network use, will be optional.</p>
 <h3>Can my agent test voice and audio?</h3>
-<p>Yes. Audio is live and two-way: your agent speaks into the phone's real microphone and hears what its real speaker plays. Try asking yours: “On my Vibium phone, open soundcheck.vibium.dev and run the Mic test: use vibium say to speak ‘Come here, Watson’ into the microphone, let the test play it back, and use vibium listen to check that ‘Come here, Watson’ came out.”</p>
+<p>Yes. Audio is live and two-way: your agent speaks into the phone's real microphone and hears what its real speaker plays. That includes live calls over a real carrier. Try asking yours: “On my Vibium phone, open soundcheck.vibium.dev and run the Mic test: use vibium say to speak ‘Come here, Watson’ into the microphone, let the test play it back, and use vibium listen to check that ‘Come here, Watson’ came out.”</p>
 <h3>Can a person watch or take over?</h3>
 <p>Yes. Watch any session live and take over when your agent needs a hand. Your agent can also record a session whenever it chooses, and you can come back to it later and verify it with <a href="https://github.com/VibiumDev/vibium/blob/main/docs/how-to-guides/check.md">Vibium Check</a>.</p>
 <h3>How is this different from device clouds like BrowserStack or Sauce Labs?</h3>
@@ -93,12 +98,17 @@
 <tr>
 <td>Physical control</td>
 <td>Test drivers on the phone, such as XCUITest or UiAutomator</td>
-<td>From the outside: screen, touch, keys, side buttons, two-way audio and an overhead camera; nothing installed by default</td>
+<td>From the outside: screen, touch, keys and two-way audio; nothing installed by default. Side buttons, overhead camera and touchscreen robot available as add-ons.</td>
 </tr>
 <tr>
 <td>Audio</td>
 <td>Often a recorded file played into the app</td>
 <td>Live and two-way: your agent speaks into the mic and hears the speaker</td>
+</tr>
+<tr>
+<td>Live phone calls</td>
+<td>Often texts only; check your plan</td>
+<td>Your agent places or answers a real carrier call, speaks and listens</td>
 </tr>
 <tr>
 <td>Private phones</td>
@@ -200,7 +210,7 @@
 </div>
 <div class="s195">
 <dt class="s196">Why not just use a remote KVM?</dt>
-<dd class="s197">A remote KVM is a good, inexpensive way to reach a computer's screen, keyboard and mouse over the network. Vibium is built for agents working real phones. Each phone is dedicated, with its own number for calls, texts and sign-in codes. Your agent drives it over MCP, the CLI or the SDKs, every session is recorded, and with hosted or managed phones we keep the phone and its Roadie running for you. And with the push button module, camera and touchscreen robot, your agent can press the phone's own side buttons, see the real screen and tap the glass, so it can get through a reboot or a locked screen without a person in the room.</dd>
+<dd class="s197">A remote KVM is a good, inexpensive way to reach a computer's screen, keyboard and mouse over the network. Vibium is built for agents working real phones. Each phone is dedicated, with its own number for calls, texts and sign-in codes. Your agent drives it over MCP, the CLI or the SDKs and can record any session, and with hosted or managed phones we keep the phone and its Roadie running for you. And with the push button module, camera and touchscreen robot, your agent can press the phone's own side buttons, see the real screen and tap the glass, so it can get through a reboot or a locked screen without a person in the room.</dd>
 </div>
 <div class="s195">
 <dt class="s196">Are these shared devices?</dt>
@@ -245,7 +255,7 @@
 </div>
 <div class="s195">
 <dt class="s196">Can my agent test voice and audio?</dt>
-<dd class="s197">Yes. Audio is live and two-way: your agent speaks into the phone's real microphone and hears what its real speaker plays. Try asking yours: “On my Vibium phone, open soundcheck.vibium.dev and run the Mic test: use vibium say to speak ‘Come here, Watson’ into the microphone, let the test play it back, and use vibium listen to check that ‘Come here, Watson’ came out.”</dd>
+<dd class="s197">Yes. Audio is live and two-way: your agent speaks into the phone's real microphone and hears what its real speaker plays. That includes live calls over a real carrier. Try asking yours: “On my Vibium phone, open soundcheck.vibium.dev and run the Mic test: use vibium say to speak ‘Come here, Watson’ into the microphone, let the test play it back, and use vibium listen to check that ‘Come here, Watson’ came out.”</dd>
 </div>
 <div class="s195">
 <dt class="s196">Can a person watch or take over?</dt>
@@ -269,12 +279,17 @@
 <tr class="s208">
 <th scope="row" class="s209">Physical control</th>
 <td class="s210">Test drivers on the phone, such as XCUITest or UiAutomator</td>
-<td class="s211">From the outside: screen, touch, keys, side buttons, two-way audio and an overhead camera; nothing installed by default</td>
+<td class="s211">From the outside: screen, touch, keys and two-way audio; nothing installed by default. Side buttons, overhead camera and touchscreen robot available as add-ons.</td>
 </tr>
 <tr class="s208">
 <th scope="row" class="s209">Audio</th>
 <td class="s210">Often a recorded file played into the app</td>
 <td class="s211">Live and two-way: your agent speaks into the mic and hears the speaker</td>
+</tr>
+<tr class="s208">
+<th scope="row" class="s209">Live phone calls</th>
+<td class="s210">Often texts only; check your plan</td>
+<td class="s211">Your agent places or answers a real carrier call, speaks and listens</td>
 </tr>
 <tr class="s208">
 <th scope="row" class="s209">Private phones</th>
