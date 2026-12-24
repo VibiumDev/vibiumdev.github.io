@@ -6,7 +6,7 @@ Browser automation for AI agents and humans, built on WebDriver BiDi.
 
 This repository contains the user-facing [Vibium](https://github.com/VibiumDev/vibium)
 website and documentation. The home page and the other product pages
-(pricing, FAQ, playground and so on) are a static export in `site/marketing/`,
+(pricing, FAQ, playground and so on) are finished static files in `site/marketing/`,
 while the documentation is an Astro site published under `/docs/`.
 
 The docs are plain Markdown so they render well on GitHub, in Starlight, and

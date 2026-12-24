@@ -34,7 +34,7 @@ class Doc:
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
-# The home, pricing and other product pages: a finished static export.
+# The home, pricing and other product pages: finished static files, edited in place.
 MARKETING_DIR = REPO_ROOT / "site" / "marketing"
 
 
