@@ -82,7 +82,7 @@ Not by default. We control each phone from the outside in, with screen capture, 
 
 ### Can my agent test voice and audio?
 
-Yes. Audio is live and two-way: your agent speaks into the phone's real microphone and hears what its real speaker plays. That includes live calls over a real carrier. Try asking yours: “On my Vibium phone, open soundcheck.vibium.dev and run the Mic test: use vibium say to speak ‘Come here, Watson’ into the microphone, let the test play it back, and use vibium listen to check that ‘Come here, Watson’ came out.”
+Yes. Audio is live and two-way: your agent speaks into the phone's real microphone and hears what its real speaker plays. That includes conversations with voice-powered AI apps. Try asking yours: “On my Vibium phone, open soundcheck.vibium.dev and run the Mic test: use vibium say to speak ‘Come here, Watson’ into the microphone, let the test play it back, and use vibium listen to check that ‘Come here, Watson’ came out.”
 
 ### Can a person watch or take over?
 
@@ -97,7 +97,7 @@ Device clouds are mostly built for CI: shared pools of phones, short sessions, r
 | Session | Usually short; phone reset after each test | Hours to months; sign-ins and apps kept |
 | Physical control | Test drivers on the phone, such as XCUITest or UiAutomator | From the outside: screen, touch, keys and two-way audio; nothing installed by default. Side buttons, overhead camera and touchscreen robot available as add-ons. |
 | Audio | Often a recorded file played into the app | Live and two-way: your agent speaks into the mic and hears the speaker |
-| Live phone calls | Often texts only; check your plan | Your agent places or answers a real carrier call, speaks and listens |
+| Live phone calls | Often texts only; check your plan | Real calls on the phone's own number, with two-way audio |
 | Private phones | Usually priced through sales | Dedicated phones at a published price |
 | Built for | Scripted test suites running in CI | Testing and automation with agents, for developers and QA teams alike |
 

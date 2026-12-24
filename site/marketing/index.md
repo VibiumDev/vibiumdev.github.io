@@ -25,7 +25,7 @@ A recent iPhone or Android, with your own eSIM or one of ours. Place and answer 
 
 ### Talks and listens
 
-Two-way audio, including live phone calls. Your agent speaks into the phone's real microphone, hears its real speaker, and can verify what was actually said.
+Two-way audio: your agent speaks into the phone's real microphone and hears its real speaker. It can hold a conversation with a voice-powered AI app, and verify what was actually said.
 
 ### Controlled from the outside
 
