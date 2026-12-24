@@ -1,0 +1,22 @@
+.vb-menu{display:none;position:static}
+.vb-menu>summary{list-style:none}
+.vb-menu>summary::-webkit-details-marker{display:none}
+.vb-menu .vb-x{display:none}
+.vb-menu[open] .vb-x{display:block}
+.vb-menu[open] .vb-bars{display:none}
+@media (max-width: 900px){.vb-links{display:none !important}.vb-menu{display:block}}
+html,body{overflow-x:clip}
+body{margin:0;background:#0F1013}
+a{color:#F5B544}a:hover{color:#FFD27F}
+@keyframes vpSun{from{transform:translateY(0)}to{transform:translateY(6px)}}
+.vp-sun{animation:vpSun 3s ease-in-out infinite alternate}
+@keyframes vpFlash{from{opacity:.95}to{opacity:0}}
+.vp-flash{animation:vpFlash .35s ease-out forwards}
+@media (prefers-reduced-motion: reduce){.vp-sun{animation:none}}
+
+@media (max-width: 640px){.hs-setup{max-width:220px}}
+@keyframes r3Blink{50%{opacity:.25}}
+.r3-rec{animation:r3Blink 1.6s infinite}
+@media (prefers-reduced-motion: reduce){.r3-rec{animation:none}}
+/* the credentials bar on phones: the label, then the three names on one line, then the link */
+@media (max-width: 640px){.vb-cred{flex-direction:column;gap:10px !important;padding:22px 12px !important}.vb-cred-names{flex-wrap:nowrap !important;gap:16px !important}.vb-cred-names span{font-size:19px !important;white-space:nowrap}.vb-cred a{white-space:nowrap;font-size:12.5px !important}}

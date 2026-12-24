@@ -34,6 +34,9 @@ class Doc:
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
+# The home, pricing and other product pages: a finished static export.
+MARKETING_DIR = REPO_ROOT / "site" / "marketing"
+
 
 def tree(directory: str, section: str) -> list[Doc]:
     """Every page directly under docs/<directory>, index first."""
@@ -81,7 +84,7 @@ DOCS: list[Doc] = [
 ]
 
 SECTION_ORDER = (
-    "Docs", "Guides", "How-to", "Cloud", "How it works", "CLI", "MCP", "Libraries", "JavaScript", "Python",
+    "Vibium Station", "Docs", "Guides", "How-to", "Cloud", "How it works", "CLI", "MCP", "Libraries", "JavaScript", "Python",
     "Java", "Reference", "Command Reference", "Skills", "Optional",
 )
 
@@ -222,7 +225,8 @@ def build_llms_txt(repo_root: Path, docs: list[Doc]) -> str:
         "",
         "This file is a curated index of the Vibium documentation for LLMs. "
         "The linked files are clean Markdown copies generated from the "
-        "canonical repository docs.",
+        "canonical repository docs. Vibium Station, dedicated real phones for "
+        "AI agents, has its own section.",
         "",
         "Use `llms-full.txt` when a single expanded context file is more useful "
         "than following individual links. Per-surface bundles hold the shared "
@@ -247,6 +251,16 @@ def build_llms_txt(repo_root: Path, docs: list[Doc]) -> str:
         raise SystemExit(
             "build_llms_txt: missing files referenced in DOCS:\n  - "
             + "\n  - ".join(missing)
+        )
+
+    # Product pages publish their Markdown at the site root: /pricing.md.
+    station = sorted(
+        MARKETING_DIR.glob("*.md"), key=lambda p: (p.name != "index.md", p.name)
+    )
+    for path in station:
+        title, desc = metadata(path)
+        sections.setdefault("Vibium Station", []).append(
+            f"- [{title}]({origin}/{path.name}): {desc}"
         )
 
     sections["Skills"] = [

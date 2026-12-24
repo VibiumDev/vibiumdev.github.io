@@ -1,0 +1,31 @@
+.vb-menu{display:none;position:static}
+.vb-menu>summary{list-style:none}
+.vb-menu>summary::-webkit-details-marker{display:none}
+.vb-menu .vb-x{display:none}
+.vb-menu[open] .vb-x{display:block}
+.vb-menu[open] .vb-bars{display:none}
+@media (max-width: 900px){.vb-links{display:none !important}.vb-menu{display:block}}
+body{margin:0;background:#0F1013}
+a{color:#F5B544}a:hover{color:#FFD27F}
+@keyframes vpSun{from{transform:translateY(0)}to{transform:translateY(6px)}}
+.vp-sun{animation:vpSun 3s ease-in-out infinite alternate}
+@keyframes vpFlash{from{opacity:.95}to{opacity:0}}
+.vp-flash{animation:vpFlash .35s ease-out forwards}
+@keyframes r3Blink{50%{opacity:.25}}
+.r3-rec{animation:r3Blink 1.6s infinite}
+
+@media (prefers-reduced-motion: reduce){.vp-sun{animation:none}.r3-rec{animation:none}}
+
+/* the setup control sits in the 3D view: top centre, short labels when space is tight, top left on narrow (stacked) stages */
+.r3-seg{position:absolute;top:16px;left:50%;transform:translateX(-50%);z-index:6}
+.r3-sm{display:none}
+@media (max-width: 1099px){.r3-lg{display:none}.r3-sm{display:inline}}
+@media (max-width: 759px){.r3-seg{left:12px;top:12px;transform:none}.r3-seg button{min-height:38px !important;padding:6px 8px !important;font-size:13px !important}}
+@media (max-width: 640px){.r3-tabs{gap:2px 18px !important}}
+@media (max-width: 440px){.r3-tabs{gap:2px 14px !important}.r3-tabs button{font-size:15px !important}}
+@media (max-width: 389px){.r3-tabs{gap:2px 10px !important}.r3-tabs button{font-size:14px !important}}
+@media (max-width: 340px){.r3-tabs{gap:2px 8px !important}.r3-tabs button{font-size:12.5px !important}}
+/* the camera-view button: only for a phone-sized screen in fullscreen, where the camera view starts hidden */
+.r3-stage[data-r3-script-off] .r3-script{display:none !important}
+@media (min-width: 760px){[data-r3-fswrap]:fullscreen > .r3-stage,[data-r3-fswrap] > .r3-stage[data-r3-full]{height:100% !important}}
+[data-r3-fswrap]:fullscreen{overflow-y:auto;overscroll-behavior:contain;background:#121418}

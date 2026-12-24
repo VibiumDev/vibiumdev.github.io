@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="favicon-512.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<style>@font-face{font-family:'Rajdhani';font-style:normal;font-weight:600;font-display:swap;src:url(assets/fonts/rajdhani-semibold.woff) format('woff')}@font-face{font-family:'Rajdhani';font-style:normal;font-weight:700;font-display:swap;src:url(assets/fonts/rajdhani-bold.woff) format('woff')}@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/ibm-plex-sans-400.woff) format('woff')}@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:500;font-display:swap;src:url(assets/fonts/ibm-plex-sans-500.woff) format('woff')}@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:600;font-display:swap;src:url(assets/fonts/ibm-plex-sans-600.woff) format('woff')}@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:700;font-display:swap;src:url(assets/fonts/ibm-plex-sans-700.woff) format('woff')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/ibm-plex-mono-400.woff) format('woff')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(assets/fonts/ibm-plex-mono-500.woff) format('woff')}</style>
+<title>Vibium FAQ</title>
+<meta name="description" content="Answers about Vibium Station: real phones versus simulators, how agents control and see the phone, setup, billing, open source, and a glossary of terms.">
+<link rel="canonical" href="https://vibium.com/faq.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vibium">
+<meta property="og:title" content="Vibium FAQ">
+<meta property="og:description" content="Answers about Vibium Station: real phones versus simulators, how agents control and see the phone, setup, billing, open source, and a glossary of terms.">
+<meta property="og:url" content="https://vibium.com/faq.html">
+<link rel="alternate" type="text/markdown" href="faq.md" title="Vibium FAQ (Markdown)">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://vibium.com/faq.html","url":"https://vibium.com/faq.html","name":"Vibium FAQ","description":"Answers about Vibium Station: real phones versus simulators, how agents control and see the phone, setup, billing, open source, and a glossary of terms.","inLanguage":"en","dateModified":"2026-12-23","isPartOf":{"@type":"WebSite","name":"Vibium","url":"https://vibium.com/"},"publisher":{"@type":"Organization","name":"Vibium, Inc.","url":"https://vibium.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://vibium.com/"},{"@type":"ListItem","position":2,"name":"FAQ","item":"https://vibium.com/faq.html"}]}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EKPFFWY13G"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});gtag('js',new Date());gtag('config','G-EKPFFWY13G',{allow_google_signals:false,allow_ad_personalization_signals:false});</script>
+<link rel="stylesheet" href="assets/css/site.css?v=6e40c0a391">
+<link rel="stylesheet" href="assets/css/faq.css?v=f816b4009e">
+<script src="./support.js?v=69fb41f325"></script>
+</head>
+<body>
+<noscript data-content>
+<h1>Common questions</h1>
+<p>Can't find your answer? Email <a href="mailto:vibes@vibium.com">vibes@vibium.com</a> and a person will reply.</p>
+<h2>The phones</h2>
+<h3>Can I just use an iOS Simulator or Android emulator?</h3>
+<p>For early checks, yes. But a simulator can't take a real call, receive a text on a real number, use a real camera, or pass the checks many apps run for a real device. Vibium is for the work that needs a real phone.</p>
+<h3>Why not just buy a phone?</h3>
+<p>You can, and it's a good way to start. A used Android or iPhone costs a few hundred dollars, and</p>
+<p><a href="https://vibium.com/docs/">Vibium</a></p>
+<p>,</p>
+<p><a href="https://github.com/VibiumDev/roadie">Vibium Roadie</a></p>
+<p>and</p>
+<p><a href="https://github.com/VibiumDev/station">Vibium Station</a></p>
+<p>are open source, so you can drive it from your own desk. What the phone alone doesn't give your agent:</p>
+<ul>
+<li><strong>A way to see and touch it from the outside.</strong> That takes screen capture, USB input and audio wiring, which is what Vibium Roadie does. Without it, automating a phone usually means developer tooling on the phone itself; on an iPhone that means Xcode and a signed WebDriverAgent.</li>
+<li><strong>A way for cloud agents to reach it.</strong> Agents in continuous integration (CI) or a cloud sandbox can't see a phone plugged into your laptop. Vibium Station makes it reachable from anywhere.</li>
+<li><strong>A place to live.</strong> Your agent needs the phone powered, online and unlocked whenever it runs, including overnight while your laptop is closed.</li>
+<li><strong>A record of what happened.</strong> When driven with Vibium, your agent can record a session whenever it chooses. Recordings are stored in Vibium Station so your team can come back to them and verify them with Vibium Check.</li>
+</ul>
+<p>Our hosted Vibium Station gives your own phones that reach and that record. If you'd rather not wire, power and look after the phones either, we can do that too.</p>
+<h3>Why not just use a remote KVM?</h3>
+<p>A remote KVM is a good, inexpensive way to reach a computer's screen, keyboard and mouse over the network. Vibium is built for agents working real phones. Each phone is dedicated, with its own number for calls, texts and sign-in codes. Your agent drives it over MCP, the CLI or the SDKs, every session is recorded, and with hosted or managed phones we keep the phone and its Roadie running for you. And with the push button module, camera and touchscreen robot, your agent can press the phone's own side buttons, see the real screen and tap the glass, so it can get through a reboot or a locked screen without a person in the room.</p>
+<h3>Are these shared devices?</h3>
+<p>No. Each phone is yours for as long as you keep it. Nobody else uses it, and it isn't wiped between sessions.</p>
+<h3>Where are the phones?</h3>
+<p>Hosted phones are kept at our location in Chicago. For larger enterprise deals, where the phones are kept can be negotiated. Phones we manage stay at your site, and we look after them remotely. Each phone is dedicated to one customer, and only that customer's agents can drive it.</p>
+<h3>Which phone models do you have?</h3>
+<p>Hosted phones are recent iPhones and Androids. If you need a specific model, the newest release, or an older phone your app's users still have, <a href="contact.html#early-access">ask us</a> and we'll quote it.</p>
+<h3>Which setup do I need?</h3>
+<p>Start with a Vibium Roadie, which covers the screen, touch, keys and two-way audio. Add a push button module for the side buttons, an overhead camera when your agent should check what's really on the screen, or a touchscreen robot for apps that only answer to a finger on the glass. All three run today on our current hardware and are priced on request; the Roadie versions are coming soon. <a href="contact.html">Tell us</a> what you need. <a href="./#setups">See the setups</a>.</p>
+<h3>Does each phone have its own number?</h3>
+<p>Yes. Each phone has a fixed number, on your own eSIM or on one we provide. It can place and answer calls, send and receive texts, and receive one-time codes.</p>
+<h3>Can I test my own app builds?</h3>
+<p>Yes. Install from the App Store or Google Play, or from TestFlight and other beta channels, the same way you would on your own phone.</p>
+<h2>Using it</h2>
+<h3>How does my agent control the phone?</h3>
+<p>Through Vibium, over the Model Context Protocol (MCP), the CLI, or the JavaScript and Python SDKs. It works with Claude Code, Codex, Antigravity, OpenCode or your own agent loop. See the <a href="https://vibium.com/docs/">docs</a>.</p>
+<h3>How does my agent see the screen?</h3>
+<p>From images, the way a person does. Vibium captures the screen and your agent reads it with multimodal AI, so it sees what your users see, not an invisible tree of elements that can change under it. <a href="https://github.com/VibiumDev/vibium/blob/main/docs/how-to-guides/check.md">Vibium Check</a> verifies from those same images, and from recordings. Lower-level access, through Android Debug Bridge (adb) on Android and WebDriverAgent on iPhone, is on our roadmap; Roadie can set that up too.</p>
+<h3>Is anything installed on the phone?</h3>
+<p>Not by default. We control each phone from the outside in, with screen capture, audio, touch and keys, the way a person would. Anything we add later, such as WebDriverAgent for lower-level access or a monitor for CPU, GPU, battery and network use, will be optional.</p>
+<h3>Can my agent test voice and audio?</h3>
+<p>Yes. Audio is live and two-way: your agent speaks into the phone's real microphone and hears what its real speaker plays. Try asking yours: “On my Vibium phone, open soundcheck.vibium.dev and run the Mic test: use vibium say to speak ‘Come here, Watson’ into the microphone, let the test play it back, and use vibium listen to check that ‘Come here, Watson’ came out.”</p>
+<h3>Can a person watch or take over?</h3>
+<p>Yes. Watch any session live and take over when your agent needs a hand. Your agent can also record a session whenever it chooses, and you can come back to it later and verify it with <a href="https://github.com/VibiumDev/vibium/blob/main/docs/how-to-guides/check.md">Vibium Check</a>.</p>
+<h3>How is this different from device clouds like BrowserStack or Sauce Labs?</h3>
+<p>Device clouds are mostly built for CI: shared pools of phones, short sessions, reset after each test. Agents need a phone of their own.</p>
+<table>
+<thead>
+<tr>
+<th>Topic</th>
+<th>Typical device clouds</th>
+<th>Vibium Station</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Session</td>
+<td>Usually short; phone reset after each test</td>
+<td>Hours to months; sign-ins and apps kept</td>
+</tr>
+<tr>
+<td>Physical control</td>
+<td>Test drivers on the phone, such as XCUITest or UiAutomator</td>
+<td>From the outside: screen, touch, keys, side buttons, two-way audio and an overhead camera; nothing installed by default</td>
+</tr>
+<tr>
+<td>Audio</td>
+<td>Often a recorded file played into the app</td>
+<td>Live and two-way: your agent speaks into the mic and hears the speaker</td>
+</tr>
+<tr>
+<td>Private phones</td>
+<td>Usually priced through sales</td>
+<td>Dedicated phones at a published price</td>
+</tr>
+<tr>
+<td>Built for</td>
+<td>Scripted test suites running in CI</td>
+<td>Testing and automation with agents, for developers and QA teams alike</td>
+</tr>
+</tbody>
+</table>
+<h2>Plans and policies</h2>
+<h3>How does setup work?</h3>
+<p>Tell us what your agent needs to do. We set up each phone by hand, confirm the details on a short call, and then hand over access.</p>
+<h3>How does billing work?</h3>
+<p>Everything is priced per phone, per month. It's free if you run it all yourself. It's $25 for your own phone on the Station we host, plus a $700 Roadie per phone, one time, unless you build your own. It's $175 for a phone at your site that we look after, and $250 for a phone we host. iPhone or Android, same price. Every paid plan is a 12-month contract, paid annually upfront. See <a href="pricing.html">Pricing</a> to build a quote.</p>
+<h3>What happens when my contract ends?</h3>
+<p>Paid plans are 12-month commitments. Your agreement covers renewal and early termination. When the contract ends, we factory-reset hosted phones and remove your eSIM. If the number is on a Vibium-provided eSIM, we release it; we never move a number from one customer to another. Roadie hardware for phones we manage comes back to us when the contract ends.</p>
+<h3>How long are recordings kept?</h3>
+<p>30 days, included with every phone. Storage and bandwidth are included, within reasonable use. Longer recording history and extra storage are available on request.</p>
+<h3>How does this relate to open-source Vibium?</h3>
+<p>Same team, same code. The open-source Vibium platform has three parts: <a href="https://vibium.com/docs/">Vibium</a> lets AI agents use browsers and phones, <a href="https://github.com/VibiumDev/roadie">Vibium Roadie</a> connects real phones to it from the outside, and <a href="https://github.com/VibiumDev/station">Vibium Station</a> is the hub that keeps track of devices, runs sessions and stores recordings. Our hosted service is that same Vibium Station, run by us, with real phones attached. The open source stays free. You only pay when we run part of it for you: the Station, and if you like, the phones too.</p>
+<h3>Can I host it myself?</h3>
+<p>Yes. <a href="https://vibium.com/docs/">Vibium</a>, <a href="https://github.com/VibiumDev/roadie">Vibium Roadie</a> and <a href="https://github.com/VibiumDev/station">Vibium Station</a> are open source, so you can run your own Station and drive a phone on your own desk. Or let us run the Station for your own phones, and look after the phones too if you'd rather not.</p>
+<h3>What can I use it for?</h3>
+<p>Building, testing and verifying software you own or are authorized to test. It isn't for scraping, account farming, spam or fake engagement, and we review each use before activating a phone number.</p>
+<h2>Glossary</h2>
+<h3>Vibium</h3>
+<p>Open-source automation and verification for AI agents. It lets an agent use browsers and phones over MCP, the CLI or the JavaScript and Python SDKs.</p>
+<h3>Vibium Station</h3>
+<p>The hub: it keeps track of which phones are online, streams their video, audio and input to your agents, and keeps sessions and recordings. It's open source, and it's also what we host for you.</p>
+<h3>Vibium Roadie</h3>
+<p>The open-source rig around each phone. It connects to the phone from the outside: screen capture over HDMI, touch and keys over USB, and two-way audio.</p>
+<h3>Push button module</h3>
+<p>The part that presses the phone's physical side buttons. Available on our current hardware; the Roadie version is coming soon.</p>
+<h3>Overhead camera</h3>
+<p>A camera above the phone that sees the real screen, for when the video feed shows black or there is no feed. Available on our current hardware; the Roadie version is coming soon.</p>
+<h3>Touchscreen robot</h3>
+<p>A robot that taps the glass with a stylus, for when USB input isn't there, such as during boot-up. Available on our current hardware; the Roadie version is coming soon.</p>
+<h3>Vibium Check</h3>
+<p>Verifies what happened in a session from the screen images and recordings, the way a person would see it.</p>
+<h3>Managed by you, managed by us, hosted by us</h3>
+<p>The three paid options: your own phones on the Station we host; phones at your site that we look after; and phones we host in our facility.</p>
+<h3>MCP</h3>
+<p>Model Context Protocol: the standard way agents connect to tools like Vibium.</p>
+<h3>WebMCP</h3>
+<p>Lets an agent in your browser use a web page's tools directly. The demo phones on this site support it.</p>
+</noscript>
+<x-dc>
+<helmet>
+
+</helmet>
+<div class="s83">
+<header class="s2">
+<nav aria-label="Main" class="s3">
+<a href="./" class="s4">
+<img src="assets/vibium-logo.svg" alt="Vibium" width="99" height="26" class="s5">
+</a>
+<div class="vb-links s6">
+<a href="./#how" class="s7">Features</a>
+<a href="./#setups" class="s7">Hardware</a>
+<a href="pricing.html" class="s7">Pricing</a>
+<a href="playground.html" class="s7">Playground</a>
+<a href="faq.html" aria-current="page" class="s84">FAQ</a>
+<a href="about.html" class="s7">About</a>
+<a href="https://vibium.com/docs/" class="s7">Docs</a>
+<a href="contact.html#early-access" style="background: {{accent}}" class="s8">Get started</a>
+</div>
+<details class="vb-menu">
+<summary aria-label="Menu" class="s9"><svg class="vb-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg><svg class="vb-x" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></summary>
+<div class="s10">
+<a href="./#how" class="s11">Features</a>
+<a href="./#setups" class="s11">Hardware</a>
+<a href="pricing.html" class="s11">Pricing</a>
+<a href="playground.html" class="s11">Playground</a>
+<a href="faq.html" aria-current="page" class="s85">FAQ</a>
+<a href="about.html" class="s11">About</a>
+<a href="https://vibium.com/docs/" class="s11">Docs</a>
+<a href="contact.html#early-access" style="background: {{accent}}" class="s12">Get started</a>
+</div>
+</details>
+</nav>
+</header>
+<main class="s120">
+<h1 class="s121">Common questions</h1>
+<p class="s191">Can't find your answer? Email <a href="mailto:vibes@vibium.com">vibes@vibium.com</a> and a person will reply.</p>
+<section class="s192">
+<h2 class="s193">The phones</h2>
+<dl class="s194">
+<div class="s195">
+<dt class="s196">Can I just use an iOS Simulator or Android emulator?</dt>
+<dd class="s197">For early checks, yes. But a simulator can't take a real call, receive a text on a real number, use a real camera, or pass the checks many apps run for a real device. Vibium is for the work that needs a real phone.</dd>
+</div>
+<div class="s195">
+<dt class="s196">Why not just buy a phone?</dt>
+<dd class="s197">You can, and it's a good way to start. A used Android or iPhone costs a few hundred dollars, and <a href="https://vibium.com/docs/">Vibium</a>, <a href="https://github.com/VibiumDev/roadie">Vibium Roadie</a> and <a href="https://github.com/VibiumDev/station">Vibium Station</a> are open source, so you can drive it from your own desk. What the phone alone doesn't give your agent:<ul class="s198"><li><strong class="s199">A way to see and touch it from the outside.</strong> That takes screen capture, USB input and audio wiring, which is what Vibium Roadie does. Without it, automating a phone usually means developer tooling on the phone itself; on an iPhone that means Xcode and a signed WebDriverAgent.</li><li><strong class="s199">A way for cloud agents to reach it.</strong> Agents in continuous integration (CI) or a cloud sandbox can't see a phone plugged into your laptop. Vibium Station makes it reachable from anywhere.</li><li><strong class="s199">A place to live.</strong> Your agent needs the phone powered, online and unlocked whenever it runs, including overnight while your laptop is closed.</li><li><strong class="s199">A record of what happened.</strong> When driven with Vibium, your agent can record a session whenever it chooses. Recordings are stored in Vibium Station so your team can come back to them and verify them with Vibium Check.</li></ul><p class="s200">Our hosted Vibium Station gives your own phones that reach and that record. If you'd rather not wire, power and look after the phones either, we can do that too.</p></dd>
+</div>
+<div class="s195">
+<dt class="s196">Why not just use a remote KVM?</dt>
+<dd class="s197">A remote KVM is a good, inexpensive way to reach a computer's screen, keyboard and mouse over the network. Vibium is built for agents working real phones. Each phone is dedicated, with its own number for calls, texts and sign-in codes. Your agent drives it over MCP, the CLI or the SDKs, every session is recorded, and with hosted or managed phones we keep the phone and its Roadie running for you. And with the push button module, camera and touchscreen robot, your agent can press the phone's own side buttons, see the real screen and tap the glass, so it can get through a reboot or a locked screen without a person in the room.</dd>
+</div>
+<div class="s195">
+<dt class="s196">Are these shared devices?</dt>
+<dd class="s197">No. Each phone is yours for as long as you keep it. Nobody else uses it, and it isn't wiped between sessions.</dd>
+</div>
+<div class="s195">
+<dt class="s196">Where are the phones?</dt>
+<dd class="s197">Hosted phones are kept at our location in Chicago. For larger enterprise deals, where the phones are kept can be negotiated. Phones we manage stay at your site, and we look after them remotely. Each phone is dedicated to one customer, and only that customer's agents can drive it.</dd>
+</div>
+<div class="s195">
+<dt class="s196">Which phone models do you have?</dt>
+<dd class="s197">Hosted phones are recent iPhones and Androids. If you need a specific model, the newest release, or an older phone your app's users still have, <a href="contact.html#early-access">ask us</a> and we'll quote it.</dd>
+</div>
+<div class="s195">
+<dt class="s196">Which setup do I need?</dt>
+<dd class="s197">Start with a Vibium Roadie, which covers the screen, touch, keys and two-way audio. Add a push button module for the side buttons, an overhead camera when your agent should check what's really on the screen, or a touchscreen robot for apps that only answer to a finger on the glass. All three run today on our current hardware and are priced on request; the Roadie versions are coming soon. <a href="contact.html">Tell us</a> what you need. <a href="./#setups">See the setups</a>.</dd>
+</div>
+<div class="s195">
+<dt class="s196">Does each phone have its own number?</dt>
+<dd class="s197">Yes. Each phone has a fixed number, on your own eSIM or on one we provide. It can place and answer calls, send and receive texts, and receive one-time codes.</dd>
+</div>
+<div class="s195">
+<dt class="s196">Can I test my own app builds?</dt>
+<dd class="s197">Yes. Install from the App Store or Google Play, or from TestFlight and other beta channels, the same way you would on your own phone.</dd>
+</div>
+</dl>
+</section>
+<section class="s192">
+<h2 class="s193">Using it</h2>
+<dl class="s194">
+<div class="s195">
+<dt class="s196">How does my agent control the phone?</dt>
+<dd class="s197">Through Vibium, over the Model Context Protocol (MCP), the CLI, or the JavaScript and Python SDKs. It works with Claude Code, Codex, Antigravity, OpenCode or your own agent loop. See the <a href="https://vibium.com/docs/">docs</a>.</dd>
+</div>
+<div class="s195">
+<dt class="s196">How does my agent see the screen?</dt>
+<dd class="s197">From images, the way a person does. Vibium captures the screen and your agent reads it with multimodal AI, so it sees what your users see, not an invisible tree of elements that can change under it. <a href="https://github.com/VibiumDev/vibium/blob/main/docs/how-to-guides/check.md">Vibium Check</a> verifies from those same images, and from recordings. Lower-level access, through Android Debug Bridge (adb) on Android and WebDriverAgent on iPhone, is on our roadmap; Roadie can set that up too.</dd>
+</div>
+<div class="s195">
+<dt class="s196">Is anything installed on the phone?</dt>
+<dd class="s197">Not by default. We control each phone from the outside in, with screen capture, audio, touch and keys, the way a person would. Anything we add later, such as WebDriverAgent for lower-level access or a monitor for CPU, GPU, battery and network use, will be optional.</dd>
+</div>
+<div class="s195">
+<dt class="s196">Can my agent test voice and audio?</dt>
+<dd class="s197">Yes. Audio is live and two-way: your agent speaks into the phone's real microphone and hears what its real speaker plays. Try asking yours: “On my Vibium phone, open soundcheck.vibium.dev and run the Mic test: use vibium say to speak ‘Come here, Watson’ into the microphone, let the test play it back, and use vibium listen to check that ‘Come here, Watson’ came out.”</dd>
+</div>
+<div class="s195">
+<dt class="s196">Can a person watch or take over?</dt>
+<dd class="s197">Yes. Watch any session live and take over when your agent needs a hand. Your agent can also record a session whenever it chooses, and you can come back to it later and verify it with <a href="https://github.com/VibiumDev/vibium/blob/main/docs/how-to-guides/check.md">Vibium Check</a>.</dd>
+</div>
+<div id="compare" style="border-top: 1px solid #2A2D35; padding: 22px 0">
+<dt class="s196">How is this different from device clouds like BrowserStack or Sauce Labs?</dt>
+<dd class="s197">Device clouds are mostly built for CI: shared pools of phones, short sessions, reset after each test. Agents need a phone of their own.<div class="s201">
+<table class="s202">
+<thead><tr class="s203">
+<th scope="col" class="s204"><span class="s205">Topic</span></th>
+<th scope="col" class="s206">Typical device clouds</th>
+<th scope="col" style="color: {{accent}}" class="s207">Vibium Station</th>
+</tr></thead>
+<tbody>
+<tr class="s208">
+<th scope="row" class="s209">Session</th>
+<td class="s210">Usually short; phone reset after each test</td>
+<td class="s211">Hours to months; sign-ins and apps kept</td>
+</tr>
+<tr class="s208">
+<th scope="row" class="s209">Physical control</th>
+<td class="s210">Test drivers on the phone, such as XCUITest or UiAutomator</td>
+<td class="s211">From the outside: screen, touch, keys, side buttons, two-way audio and an overhead camera; nothing installed by default</td>
+</tr>
+<tr class="s208">
+<th scope="row" class="s209">Audio</th>
+<td class="s210">Often a recorded file played into the app</td>
+<td class="s211">Live and two-way: your agent speaks into the mic and hears the speaker</td>
+</tr>
+<tr class="s208">
+<th scope="row" class="s209">Private phones</th>
+<td class="s210">Usually priced through sales</td>
+<td class="s211">Dedicated phones at a published price</td>
+</tr>
+<tr class="s208">
+<th scope="row" class="s209">Built for</th>
+<td class="s210">Scripted test suites running in CI</td>
+<td class="s211">Testing and automation with agents, for developers and QA teams alike</td>
+</tr>
+</tbody>
+</table>
+</div></dd>
+</div>
+</dl>
+</section>
+<section class="s192">
+<h2 class="s193">Plans and policies</h2>
+<dl class="s194">
+<div class="s195">
+<dt class="s196">How does setup work?</dt>
+<dd class="s197">Tell us what your agent needs to do. We set up each phone by hand, confirm the details on a short call, and then hand over access.</dd>
+</div>
+<div class="s195">
+<dt class="s196">How does billing work?</dt>
+<dd class="s197">Everything is priced per phone, per month. It's free if you run it all yourself. It's $25 for your own phone on the Station we host, plus a $700 Roadie per phone, one time, unless you build your own. It's $175 for a phone at your site that we look after, and $250 for a phone we host. iPhone or Android, same price. Every paid plan is a 12-month contract, paid annually upfront. See <a href="pricing.html">Pricing</a> to build a quote.</dd>
+</div>
+<div class="s195">
+<dt class="s196">What happens when my contract ends?</dt>
+<dd class="s197">Paid plans are 12-month commitments. Your agreement covers renewal and early termination. When the contract ends, we factory-reset hosted phones and remove your eSIM. If the number is on a Vibium-provided eSIM, we release it; we never move a number from one customer to another. Roadie hardware for phones we manage comes back to us when the contract ends.</dd>
+</div>
+<div class="s195">
+<dt class="s196">How long are recordings kept?</dt>
+<dd class="s197">30 days, included with every phone. Storage and bandwidth are included, within reasonable use. Longer recording history and extra storage are available on request.</dd>
+</div>
+<div class="s195">
+<dt class="s196">How does this relate to open-source Vibium?</dt>
+<dd class="s197">Same team, same code. The open-source Vibium platform has three parts: <a href="https://vibium.com/docs/">Vibium</a> lets AI agents use browsers and phones, <a href="https://github.com/VibiumDev/roadie">Vibium Roadie</a> connects real phones to it from the outside, and <a href="https://github.com/VibiumDev/station">Vibium Station</a> is the hub that keeps track of devices, runs sessions and stores recordings. Our hosted service is that same Vibium Station, run by us, with real phones attached. The open source stays free. You only pay when we run part of it for you: the Station, and if you like, the phones too.</dd>
+</div>
+<div class="s195">
+<dt class="s196">Can I host it myself?</dt>
+<dd class="s197">Yes. <a href="https://vibium.com/docs/">Vibium</a>, <a href="https://github.com/VibiumDev/roadie">Vibium Roadie</a> and <a href="https://github.com/VibiumDev/station">Vibium Station</a> are open source, so you can run your own Station and drive a phone on your own desk. Or let us run the Station for your own phones, and look after the phones too if you'd rather not.</dd>
+</div>
+<div class="s195">
+<dt class="s196">What can I use it for?</dt>
+<dd class="s197">Building, testing and verifying software you own or are authorized to test. It isn't for scraping, account farming, spam or fake engagement, and we review each use before activating a phone number.</dd>
+</div>
+</dl>
+</section>
+<section id="glossary" style="margin-top: 64px; display: flex; flex-wrap: wrap; gap: 8px 48px; scroll-margin-top: 24px">
+<h2 class="s193">Glossary</h2>
+<dl class="s194">
+<div class="s195">
+<dt class="s196">Vibium</dt>
+<dd class="s197">Open-source automation and verification for AI agents. It lets an agent use browsers and phones over MCP, the CLI or the JavaScript and Python SDKs.</dd>
+</div>
+<div class="s195">
+<dt class="s196">Vibium Station</dt>
+<dd class="s197">The hub: it keeps track of which phones are online, streams their video, audio and input to your agents, and keeps sessions and recordings. It&#39;s open source, and it&#39;s also what we host for you.</dd>
+</div>
+<div class="s195">
+<dt class="s196">Vibium Roadie</dt>
+<dd class="s197">The open-source rig around each phone. It connects to the phone from the outside: screen capture over HDMI, touch and keys over USB, and two-way audio.</dd>
+</div>
+<div class="s195">
+<dt class="s196">Push button module</dt>
+<dd class="s197">The part that presses the phone&#39;s physical side buttons. Available on our current hardware; the Roadie version is coming soon.</dd>
+</div>
+<div class="s195">
+<dt class="s196">Overhead camera</dt>
+<dd class="s197">A camera above the phone that sees the real screen, for when the video feed shows black or there is no feed. Available on our current hardware; the Roadie version is coming soon.</dd>
+</div>
+<div class="s195">
+<dt class="s196">Touchscreen robot</dt>
+<dd class="s197">A robot that taps the glass with a stylus, for when USB input isn&#39;t there, such as during boot-up. Available on our current hardware; the Roadie version is coming soon.</dd>
+</div>
+<div class="s195">
+<dt class="s196">Vibium Check</dt>
+<dd class="s197">Verifies what happened in a session from the screen images and recordings, the way a person would see it.</dd>
+</div>
+<div class="s195">
+<dt class="s196">Managed by you, managed by us, hosted by us</dt>
+<dd class="s197">The three paid options: your own phones on the Station we host; phones at your site that we look after; and phones we host in our facility.</dd>
+</div>
+<div class="s195">
+<dt class="s196">MCP</dt>
+<dd class="s197">Model Context Protocol: the standard way agents connect to tools like Vibium.</dd>
+</div>
+<div class="s195">
+<dt class="s196">WebMCP</dt>
+<dd class="s197">Lets an agent in your browser use a web page&#39;s tools directly. The demo phones on this site support it.</dd>
+</div>
+</dl>
+</section>
+</main>
+<footer class="s75">
+<div class="s76">
+<div class="s77">
+<img src="assets/vibium-logo.svg" alt="Vibium" width="76" height="20" class="s78">
+<span class="s79">Verification tools for AI agents · © Vibium, Inc.</span>
+</div>
+<div class="s80">
+<a href="pricing.html" class="s81">Pricing</a>
+<a href="playground.html" class="s81">Playground</a>
+<a href="faq.html" class="s81">FAQ</a>
+<a href="faq.html#glossary" class="s81">Glossary</a>
+<a href="about.html" class="s81">About</a>
+<a href="support.html" class="s81">Support</a>
+<a href="https://vibium.com/docs/" class="s81">Docs</a>
+<a href="https://github.com/VibiumDev" class="s81">Open source</a>
+<a href="contact.html" class="s81">Contact</a>
+<a href="privacy.html" class="s81">Privacy</a>
+</div>
+<div class="s82">
+<span class="s25">For agents</span>
+<a href="llms.txt" class="s81">llms.txt</a>
+<a href="AGENTS.md" class="s81">AGENTS.md</a>
+<a href="sitemap.md" class="s81">sitemap.md</a>
+<a href=".well-known/agent-skills/index.json" class="s81">Agent skills</a>
+<a href="webmcp.md" class="s81">WebMCP tools</a>
+</div>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#F5822A","options":["#F5822A","#F5B544","#7FD1C6","#B9A6FF"]},"$preview":{"width":1440,"height":4590}}'></script>
+<script src="assets/js/faq.js?v=a0fc59d1be"></script>
+</body>
+</html>

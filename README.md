@@ -5,8 +5,9 @@
 Browser automation for AI agents and humans, built on WebDriver BiDi.
 
 This repository contains the user-facing [Vibium](https://github.com/VibiumDev/vibium)
-website and documentation. The homepage is an Astro page at `/`, while the
-documentation is published under `/docs/`.
+website and documentation. The home page and the other product pages
+(pricing, FAQ, playground and so on) are a static export in `site/marketing/`,
+while the documentation is an Astro site published under `/docs/`.
 
 The docs are plain Markdown so they render well on GitHub, in Starlight, and
 inside an agent context window.
@@ -45,12 +46,11 @@ The top-level `Makefile` is the build entrypoint:
 - `make clean` removes generated output listed in `scripts/clean-manifest.txt`
   and deletes stray `.DS_Store` files.
 
-Edit the homepage in `site/src/pages/index.astro`. Edit canonical docs content
-in `README.md` and `docs/`; `scripts/sync_starlight.py` copies those files into
+The product pages in `site/marketing/` are generated; replace the folder rather
+than editing it (see `site/marketing-README.md`). Edit canonical docs content in `README.md` and `docs/`; `scripts/sync_starlight.py` copies those files into
 Starlight under `/docs/`.
 
-Edit canonical brand imagery in `site/src/assets/brand/` and landing page
-imagery in `site/src/assets/landing/`. The favicon files in `site/public/` are
+Edit canonical brand imagery in `site/src/assets/brand/`. The favicon files in `site/public/` are
 stable served assets.
 
 The generated `site/public/llms.txt` is a spec-compliant index served at
