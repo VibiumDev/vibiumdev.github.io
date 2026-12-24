@@ -1,10 +1,16 @@
 # site/marketing
 
 The home, pricing, FAQ, about, support, contact, privacy and playground pages.
-This is a finished static export, not source: to update it, replace the whole
-folder with a new export.
+Edit these files here: this folder is the only copy. It began as an export from
+another tool, so do not replace it with a new export; that would undo changes
+made since.
 
-`scripts/postprocess_site.py` copies it over `site/dist/` after Astro builds, so
+- Most text on an HTML page appears twice, in `<noscript data-content>` and in
+  the page itself. Change both, and the matching `.md` file.
+- Each page's code is one long string in `assets/js/<page>.js`. The demo phone's
+  code is in both `index.js` and `playground.js`, so change both.
+
+`scripts/postprocess_site.py` copies this folder over `site/dist/` after Astro builds, so
 these pages appear in `make build`, `make preview` and the deployed site, but
 not in `make serve` (the dev server shows only `/docs/`).
 

@@ -2,7 +2,7 @@
 title: "Vibium FAQ"
 description: "Answers about Vibium Station: real phones versus simulators, how agents control and see the phone, setup, billing, open source, and a glossary of terms."
 doc_version: "1"
-last_updated: 2026-12-23
+last_updated: 2026-12-24
 ---
 
 # Common questions
@@ -40,7 +40,7 @@ Our hosted Vibium Station gives your own phones that reach and that record. If y
 
 ### Why not just use a remote KVM?
 
-A remote KVM is a good, inexpensive way to reach a computer's screen, keyboard and mouse over the network. Vibium is built for agents working real phones. Each phone is dedicated, with its own number for calls, texts and sign-in codes. Your agent drives it over MCP, the CLI or the SDKs, every session is recorded, and with hosted or managed phones we keep the phone and its Roadie running for you. And with the push button module, camera and touchscreen robot, your agent can press the phone's own side buttons, see the real screen and tap the glass, so it can get through a reboot or a locked screen without a person in the room.
+A remote KVM is a good, inexpensive way to reach a computer's screen, keyboard and mouse over the network. Vibium is built for agents working real phones. Each phone is dedicated, with its own number for calls, texts and sign-in codes. Your agent drives it over MCP, the CLI or the SDKs and can record any session, and with hosted or managed phones we keep the phone and its Roadie running for you. And with the push button module, camera and touchscreen robot, your agent can press the phone's own side buttons, see the real screen and tap the glass, so it can get through a reboot or a locked screen without a person in the room.
 
 ### Are these shared devices?
 
@@ -82,7 +82,7 @@ Not by default. We control each phone from the outside in, with screen capture, 
 
 ### Can my agent test voice and audio?
 
-Yes. Audio is live and two-way: your agent speaks into the phone's real microphone and hears what its real speaker plays. Try asking yours: “On my Vibium phone, open soundcheck.vibium.dev and run the Mic test: use vibium say to speak ‘Come here, Watson’ into the microphone, let the test play it back, and use vibium listen to check that ‘Come here, Watson’ came out.”
+Yes. Audio is live and two-way: your agent speaks into the phone's real microphone and hears what its real speaker plays. That includes conversations with voice-powered AI apps. Try asking yours: “On my Vibium phone, open soundcheck.vibium.dev and run the Mic test: use vibium say to speak ‘Come here, Watson’ into the microphone, let the test play it back, and use vibium listen to check that ‘Come here, Watson’ came out.”
 
 ### Can a person watch or take over?
 
@@ -95,8 +95,9 @@ Device clouds are mostly built for CI: shared pools of phones, short sessions, r
 | Topic | Typical device clouds | Vibium Station |
 | --- | --- | --- |
 | Session | Usually short; phone reset after each test | Hours to months; sign-ins and apps kept |
-| Physical control | Test drivers on the phone, such as XCUITest or UiAutomator | From the outside: screen, touch, keys, side buttons, two-way audio and an overhead camera; nothing installed by default |
+| Physical control | Test drivers on the phone, such as XCUITest or UiAutomator | From the outside: screen, touch, keys and two-way audio; nothing installed by default. Side buttons, overhead camera and touchscreen robot available as add-ons. |
 | Audio | Often a recorded file played into the app | Live and two-way: your agent speaks into the mic and hears the speaker |
+| Live phone calls | Often texts only; check your plan | Real calls on the phone's own number, with two-way audio |
 | Private phones | Usually priced through sales | Dedicated phones at a published price |
 | Built for | Scripted test suites running in CI | Testing and automation with agents, for developers and QA teams alike |
 

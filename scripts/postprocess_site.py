@@ -98,7 +98,7 @@ def write_markdown_mirrors(root: Path, dist: Path, last_updated: str) -> int:
 def publish_marketing(dist: Path) -> int:
     """Copy the home, pricing and other product pages over the built site.
 
-    They are a finished static export (see site/marketing-README.md), so Astro
+    They are finished static files (see site/marketing-README.md), so Astro
     does not build them. This runs after the docs mirrors are written: the
     export's index.md replaces the README mirror as the home page's Markdown.
     """

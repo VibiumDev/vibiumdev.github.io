@@ -38,6 +38,15 @@ async function docsPages() {
 
 const PRODUCT_PAGES = ['index', 'playground', 'pricing', 'faq', 'about', 'support', 'contact', 'privacy'];
 
+test('every product page has a large share image', async () => {
+  for (const page of PRODUCT_PAGES) {
+    const html = await readBuilt(`${page}.html`);
+    assert.match(html, /<meta property="og:image" content="https:\/\/vibium\.com\/assets\/og-image\.jpg">/, page);
+    assert.match(html, /<meta name="twitter:card" content="summary_large_image">/, page);
+  }
+  assert.equal(await exists('assets/og-image.jpg'), true);
+});
+
 test('homepage is the Vibium Station page and links to docs', async () => {
   const html = await readBuilt('index.html');
 

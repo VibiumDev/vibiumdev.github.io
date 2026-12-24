@@ -2,7 +2,7 @@
 title: "Vibium: Phones for Agents"
 description: "Vibium Station gives AI agents dedicated real iPhones and Androids, controlled from the outside by Vibium Roadie. Drive them over MCP, CLI or SDK, or run it all yourself for free."
 doc_version: "1"
-last_updated: 2026-12-23
+last_updated: 2026-12-24
 ---
 
 # Phones for agents.
@@ -25,7 +25,7 @@ A recent iPhone or Android, with your own eSIM or one of ours. Place and answer 
 
 ### Talks and listens
 
-Two-way audio: your agent speaks into the phone's real microphone and hears its real speaker. Record something, play it back, and verify what was actually said.
+Two-way audio: your agent speaks into the phone's real microphone and hears its real speaker. It can hold a conversation with a voice-powered AI app, and verify what was actually said.
 
 ### Controlled from the outside
 
@@ -49,7 +49,7 @@ Each phone sits in a Vibium Roadie, our open-source rig that connects to it from
 
 ### Roadie
 
-Sees the screen over HDMI and works it over USB: touch, keyboard and mouse, plus two-way audio, and a push button module for the side buttons.
+Sees the screen over HDMI and works it over USB: touch, keyboard and mouse, plus two-way audio.
 
 ### Roadie + overhead camera
 

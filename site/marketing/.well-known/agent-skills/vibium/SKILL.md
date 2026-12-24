@@ -18,7 +18,7 @@ description: Use Vibium to give an AI agent a real phone (iPhone or Android), dr
 
 ## Use a phone
 
-- The phone is controlled from the outside: screen capture, touch, keys, side buttons and two-way audio. Nothing is installed on it by default.
+- The phone is controlled from the outside: screen capture, touch, keys and two-way audio, with side buttons as an add-on. Nothing is installed on it by default.
 - Read the screen from images, the way a person does.
 - Record a session when you want evidence; verify it later with Vibium Check.
 - Audio check: on the phone, open soundcheck.vibium.dev, run the Mic test, speak with `vibium say`, and confirm with `vibium listen`.
